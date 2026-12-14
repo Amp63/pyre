@@ -601,14 +601,14 @@ testing = ["coverage", "pytest", "pytest-cov", "pytest-regressions", "requests"]
 
 [[package]]
 name = "mcitemlib"
-version = "0.5.3"
+version = "0.5.4"
 description = "A library for creating and editing Minecraft items using python"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "mcitemlib-0.5.3-py3-none-any.whl", hash = "sha256:a56505ebebbc4e0094dea7aa3e56b2541a46f622adc73ac577d47d87f1e4bcb9"},
-    {file = "mcitemlib-0.5.3.tar.gz", hash = "sha256:0ac7ad9099524a870edb3599cdbef478f1cc52ca64c936cd86358440751cd536"},
+    {file = "mcitemlib-0.5.4-py3-none-any.whl", hash = "sha256:149b7abe9ca8de4855ec6a3578d4c84492b8ca90812c32abea217ecea017eb5f"},
+    {file = "mcitemlib-0.5.4.tar.gz", hash = "sha256:f0df9b1de5d7d58b3eb13cadfec9b5c1db6e9dd5c3c63f1bbcb89a2e95e7bf9b"},
 ]
 
 [package.dependencies]
@@ -1106,4 +1106,4 @@ dev = ["pytest", "twine"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10"
-content-hash = "d0a40aba01ea798c2615f7a6a3fde8790c4eb7237da1cb711fead781ed24bb55"
+content-hash = "e1f429ef3418dfc7b2578436eb34fce14ae2c89fc37a284196c70cc478ecf5c3"
