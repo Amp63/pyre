@@ -92,15 +92,17 @@ def _reformat_codeblock_tags(tags: list[ActionTag], codeblock_type: str, codeblo
     return reformatted_tags
 
 
-def _get_codeblock_tags(codeblock_type: str, codeblock_name: str, applied_tags: dict[str, str]) -> list[dict]:
+def _get_codeblock_tags(codeblock_type: str, codeblock_name: str, applied_tags: dict[str, str], tag_action_name: str|None=None) -> list[dict]:
     """
     Get tags for the specified codeblock type and name.
+
+    `tag_action_name` overrides the action name written into the tag items (sub-action blocks use the sub-action key).
     """
     action_data = ACTION_DATA[codeblock_type][codeblock_name]
     if action_data.is_deprecated:
         warn(f'Action "{codeblock_name}" is deprecated: {action_data.deprecated_note}')
     tags = action_data.tags
-    return _reformat_codeblock_tags(tags, codeblock_type, codeblock_name, applied_tags)
+    return _reformat_codeblock_tags(tags, codeblock_type, tag_action_name or codeblock_name, applied_tags)
 
 
 class CodeBlock:
@@ -198,8 +200,9 @@ class CodeBlock:
                 subaction = self.data.get('subAction')
                 if subaction is not None:
                     if subaction in SUBACTION_LOOKUP:
+                        # DF writes the sub-action key (e.g. 'PIsNear'), not the condition's action name ('IsNear'), into tag items
                         subaction_block_type, subaction_action = SUBACTION_LOOKUP[subaction]
-                        tags = _get_codeblock_tags(subaction_block_type, subaction_action, self.tags)
+                        tags = _get_codeblock_tags(subaction_block_type, subaction_action, self.tags, subaction)
                     else:
                         tags = []
                 else:

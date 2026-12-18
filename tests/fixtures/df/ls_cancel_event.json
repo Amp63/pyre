@@ -1,0 +1,38 @@
+{
+  "recorded_at": "2026-12-18T20:15:52+00:00",
+  "template": {
+    "blocks": [
+      {
+        "id": "block",
+        "block": "event",
+        "args": {
+          "items": []
+        },
+        "action": "Join",
+        "attribute": "LS-CANCEL"
+      },
+      {
+        "id": "block",
+        "block": "control",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Ticks",
+                  "tag": "Time Unit",
+                  "action": "Wait",
+                  "block": "control"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "Wait"
+      }
+    ]
+  }
+}

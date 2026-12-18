@@ -1,0 +1,623 @@
+{
+  "recorded_at": "2026-12-18T20:15:52+00:00",
+  "template": {
+    "blocks": [
+      {
+        "id": "block",
+        "block": "func",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "False",
+                  "tag": "Is Hidden",
+                  "action": "dynamic",
+                  "block": "func"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "data": "df actions_and_items"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "comp",
+                "data": {
+                  "name": "<green>Hello %default"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "True",
+                  "tag": "Inherit Styles",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 24
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Add spaces",
+                  "tag": "Text Value Merging",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 25
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Regular",
+                  "tag": "Alignment Mode",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "SendMessage"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "comp",
+                "data": {
+                  "name": "quotes: it's \"here\""
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "True",
+                  "tag": "Inherit Styles",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 24
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Add spaces",
+                  "tag": "Text Value Merging",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 25
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Regular",
+                  "tag": "Alignment Mode",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "SendMessage",
+        "target": "AllPlayers"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "txt",
+                "data": {
+                  "name": "multi\nline"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "True",
+                  "tag": "Inherit Styles",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 24
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Add spaces",
+                  "tag": "Text Value Merging",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 25
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Centered",
+                  "tag": "Alignment Mode",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "SendMessage"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "item",
+                "data": {
+                  "item": "{DF_NBT:5023,count:1,id:\"minecraft:diamond_sword\"}"
+                }
+              },
+              "slot": 0
+            }
+          ]
+        },
+        "action": "GiveItems"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "item",
+                "data": {
+                  "item": "{DF_NBT:5023,count:10,id:\"minecraft:cooked_beef\"}"
+                }
+              },
+              "slot": 0
+            }
+          ]
+        },
+        "action": "GiveItems"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "item",
+                "data": {
+                  "item": "{DF_NBT:5023,components:{\"minecraft:custom_name\":{bold:0b,color:\"green\",italic:0b,obfuscated:0b,strikethrough:0b,text:\"Magic stick\",underlined:0b}},count:1,id:\"minecraft:stick\"}"
+                }
+              },
+              "slot": 0
+            }
+          ]
+        },
+        "action": "GiveItems"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "item",
+                "data": {
+                  "item": "{DF_NBT:5023,components:{\"minecraft:custom_data\":{PublicBukkitValues:{\"hypercube:power\":5.0d}}},count:1,id:\"minecraft:stick\"}"
+                }
+              },
+              "slot": 0
+            }
+          ]
+        },
+        "action": "GiveItems"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 1,
+                "id": "snd",
+                "data": {
+                  "mappingVersion": 0,
+                  "sound": "minecraft:block.note_block.pling",
+                  "pitch": 2.0,
+                  "vol": 0.5
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Master",
+                  "tag": "Sound Source",
+                  "action": "PlaySound",
+                  "block": "player_action"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "PlaySound"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 1,
+                "id": "pot",
+                "data": {
+                  "mappingVersion": 0,
+                  "pot": "minecraft:speed",
+                  "dur": 100,
+                  "amp": 2
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "True",
+                  "tag": "Show Icon",
+                  "action": "GivePotion",
+                  "block": "player_action"
+                }
+              },
+              "slot": 24
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "True",
+                  "tag": "Overwrite Effect",
+                  "action": "GivePotion",
+                  "block": "player_action"
+                }
+              },
+              "slot": 25
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Regular",
+                  "tag": "Effect Particles",
+                  "action": "GivePotion",
+                  "block": "player_action"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "GivePotion"
+      },
+      {
+        "id": "block",
+        "block": "set_var",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "num",
+                  "scope": "line"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "num",
+                "data": {
+                  "name": "2.5"
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "="
+      },
+      {
+        "id": "block",
+        "block": "set_var",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "expr",
+                  "scope": "line"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "num",
+                "data": {
+                  "name": "%math(%var(num)+1)"
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "="
+      },
+      {
+        "id": "block",
+        "block": "set_var",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "saved",
+                  "scope": "saved"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "g_val",
+                "data": {
+                  "type": "Location",
+                  "target": "Selection"
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "="
+      },
+      {
+        "id": "block",
+        "block": "set_var",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "loc",
+                  "scope": "local"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "loc",
+                "data": {
+                  "isBlock": false,
+                  "loc": {
+                    "x": 1.0,
+                    "y": 2.0,
+                    "z": 3.0,
+                    "pitch": 10.0,
+                    "yaw": 20.0
+                  }
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "="
+      },
+      {
+        "id": "block",
+        "block": "set_var",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "vec",
+                  "scope": "unsaved"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "vec",
+                "data": {
+                  "x": 1.0,
+                  "y": 2.0,
+                  "z": 3.0
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "="
+      },
+      {
+        "id": "block",
+        "block": "set_var",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "it's",
+                  "scope": "unsaved"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "g_val",
+                "data": {
+                  "type": "Player Count",
+                  "target": "Default"
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "="
+      },
+      {
+        "id": "block",
+        "block": "entity_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "num",
+                "data": {
+                  "name": "20"
+                }
+              },
+              "slot": 0
+            }
+          ]
+        },
+        "action": "Heal",
+        "target": "LastEntity"
+      },
+      {
+        "id": "block",
+        "block": "game_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "item",
+                "data": {
+                  "item": "{DF_NBT:5023,count:1,id:\"minecraft:stone\"}"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "loc",
+                "data": {
+                  "isBlock": true,
+                  "loc": {
+                    "x": 1.5,
+                    "y": 2.5,
+                    "z": 3.5,
+                    "pitch": 0.0,
+                    "yaw": 0.0
+                  }
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": " SetBlock "
+      }
+    ]
+  }
+}

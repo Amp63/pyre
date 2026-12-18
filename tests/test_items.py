@@ -216,6 +216,12 @@ def test_particle_hex_color(color):
     assert Particle('dust', color=color).particle_data['data']['rgb'] == 0xFF0000
 
 
+@pytest.mark.parametrize('material', ['stone', 'minecraft:stone', 'STONE'])
+def test_particle_material_uses_bukkit_name(material):
+    # DF stores materials as upper-case Bukkit names (verified with a place/scan recording)
+    assert Particle.Block(material=material).particle_data['data']['material'] == 'STONE'
+
+
 # --- Slots ---
 
 def test_explicit_slot_overrides_position():

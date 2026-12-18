@@ -1,0 +1,185 @@
+{
+  "recorded_at": "2026-12-18T20:15:52+00:00",
+  "template": {
+    "blocks": [
+      {
+        "id": "block",
+        "block": "event",
+        "args": {
+          "items": []
+        },
+        "action": "RightClick"
+      },
+      {
+        "id": "block",
+        "block": "if_var",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "x",
+                  "scope": "line"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "num",
+                "data": {
+                  "name": "5"
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "="
+      },
+      {
+        "id": "bracket",
+        "direct": "open",
+        "type": "norm"
+      },
+      {
+        "id": "block",
+        "block": "if_player",
+        "args": {
+          "items": []
+        },
+        "action": "IsSneaking",
+        "attribute": "NOT"
+      },
+      {
+        "id": "bracket",
+        "direct": "open",
+        "type": "norm"
+      },
+      {
+        "id": "block",
+        "block": "control",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "num",
+                "data": {
+                  "name": "1"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Ticks",
+                  "tag": "Time Unit",
+                  "action": "Wait",
+                  "block": "control"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "Wait"
+      },
+      {
+        "id": "bracket",
+        "direct": "close",
+        "type": "norm"
+      },
+      {
+        "id": "bracket",
+        "direct": "close",
+        "type": "norm"
+      },
+      {
+        "id": "block",
+        "block": "else"
+      },
+      {
+        "id": "bracket",
+        "direct": "open",
+        "type": "norm"
+      },
+      {
+        "id": "block",
+        "block": "if_entity",
+        "args": {
+          "items": []
+        },
+        "action": "IsGrounded",
+        "target": "Default"
+      },
+      {
+        "id": "bracket",
+        "direct": "open",
+        "type": "norm"
+      },
+      {
+        "id": "bracket",
+        "direct": "close",
+        "type": "norm"
+      },
+      {
+        "id": "bracket",
+        "direct": "close",
+        "type": "norm"
+      },
+      {
+        "id": "block",
+        "block": "if_game",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "loc",
+                "data": {
+                  "isBlock": false,
+                  "loc": {
+                    "x": 1.0,
+                    "y": 2.0,
+                    "z": 3.0,
+                    "pitch": 0.0,
+                    "yaw": 0.0
+                  }
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "item",
+                "data": {
+                  "item": "{DF_NBT:5023,count:1,id:\"minecraft:stone\"}"
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "BlockEquals"
+      },
+      {
+        "id": "bracket",
+        "direct": "open",
+        "type": "norm"
+      },
+      {
+        "id": "bracket",
+        "direct": "close",
+        "type": "norm"
+      }
+    ]
+  }
+}

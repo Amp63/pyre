@@ -1,0 +1,219 @@
+{
+  "recorded_at": "2026-12-18T20:15:52+00:00",
+  "template": {
+    "blocks": [
+      {
+        "id": "block",
+        "block": "func",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "False",
+                  "tag": "Is Hidden",
+                  "action": "dynamic",
+                  "block": "func"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "data": "df changed tags"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "txt",
+                "data": {
+                  "name": "x"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "True",
+                  "tag": "Inherit Styles",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 24
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Add spaces",
+                  "tag": "Text Value Merging",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 25
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Centered",
+                  "tag": "Alignment Mode",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "SendMessage"
+      },
+      {
+        "id": "block",
+        "block": "select_obj",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "item",
+                "data": {
+                  "item": "{DF_NBT:5023,count:1,id:\"minecraft:stone\"}"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Has All Items",
+                  "tag": "Check Mode",
+                  "action": "HasItem",
+                  "block": "if_player"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "PlayersCond",
+        "subAction": "HasItem"
+      },
+      {
+        "id": "block",
+        "block": "select_obj",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Cube",
+                  "tag": "Shape",
+                  "action": "PIsNear",
+                  "block": "if_player"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "FilterCondition",
+        "subAction": "PIsNear"
+      },
+      {
+        "id": "block",
+        "block": "repeat",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "x",
+                  "scope": "line"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "txt",
+                "data": {
+                  "name": "abc"
+                }
+              },
+              "slot": 1
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "True",
+                  "tag": "Ignore Case",
+                  "action": "StartsWith",
+                  "block": "if_var"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "While",
+        "subAction": "StartsWith"
+      },
+      {
+        "id": "bracket",
+        "direct": "open",
+        "type": "repeat"
+      },
+      {
+        "id": "block",
+        "block": "control",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Ticks",
+                  "tag": "Time Unit",
+                  "action": "Wait",
+                  "block": "control"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "Wait"
+      },
+      {
+        "id": "bracket",
+        "direct": "close",
+        "type": "repeat"
+      }
+    ]
+  }
+}

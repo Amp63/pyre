@@ -1,0 +1,129 @@
+{
+  "recorded_at": "2026-12-18T20:15:52+00:00",
+  "template": {
+    "blocks": [
+      {
+        "id": "block",
+        "block": "func",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "pn_el",
+                "data": {
+                  "name": "p",
+                  "type": "num",
+                  "default_value": {
+                    "version": 0,
+                    "id": "num",
+                    "data": {
+                      "name": "5"
+                    }
+                  },
+                  "plural": false,
+                  "optional": true,
+                  "description": "desc",
+                  "note": "note"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "pn_el",
+                "data": {
+                  "name": "q",
+                  "type": "comp",
+                  "plural": true,
+                  "optional": false
+                }
+              },
+              "slot": 1
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "True",
+                  "tag": "Is Hidden",
+                  "action": "dynamic",
+                  "block": "func"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "data": "my func"
+      },
+      {
+        "id": "block",
+        "block": "call_func",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "num",
+                "data": {
+                  "name": "1"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "p",
+                  "scope": "line"
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "data": "other"
+      },
+      {
+        "id": "block",
+        "block": "start_process",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Don't copy",
+                  "tag": "Local Variables",
+                  "action": "dynamic",
+                  "block": "start_process"
+                }
+              },
+              "slot": 25
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "With current targets",
+                  "tag": "Target Mode",
+                  "action": "dynamic",
+                  "block": "start_process"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "data": "proc"
+      }
+    ]
+  }
+}

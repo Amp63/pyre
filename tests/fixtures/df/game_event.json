@@ -1,0 +1,73 @@
+{
+  "recorded_at": "2026-12-18T20:15:52+00:00",
+  "template": {
+    "blocks": [
+      {
+        "id": "block",
+        "block": "game_event",
+        "args": {
+          "items": []
+        },
+        "action": "PlotStartup"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "txt",
+                "data": {
+                  "name": "up"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "True",
+                  "tag": "Inherit Styles",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 24
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Add spaces",
+                  "tag": "Text Value Merging",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 25
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Regular",
+                  "tag": "Alignment Mode",
+                  "action": "SendMessage",
+                  "block": "player_action"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "SendMessage"
+      }
+    ]
+  }
+}

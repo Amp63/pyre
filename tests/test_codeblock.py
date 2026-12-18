@@ -142,6 +142,20 @@ def test_subaction_tags_come_from_the_conditional():
     assert if_player_tags and set(tag_options(block)) == if_player_tags
 
 
+@pytest.mark.parametrize('select_action,sub_action,tag_block', [
+    ('FilterCondition', 'PIsNear', 'if_player'),
+    ('EntitiesCond', 'EIsNear', 'if_entity'),
+    ('PlayersCond', 'HasItem', 'if_player'),
+])
+def test_subaction_tag_items_use_subaction_key(select_action, sub_action, tag_block):
+    # Matches what DF stores (verified with a place/scan round trip): the tag's "action" is the
+    # sub-action key, and its "block" is the conditional block the sub-action comes from
+    block = CodeBlock.new_subaction_block('select_obj', select_action, (), {}, sub_action, False).build()
+    tag_items = [a['item']['data'] for a in block['args']['items'] if a['item']['id'] == 'bl_tag']
+    assert tag_items
+    assert all(t['action'] == sub_action and t['block'] == tag_block for t in tag_items)
+
+
 def test_ls_cancel_event():
     block = PlayerEvent.Join(ls_cancel=True, codeblocks=[]).codeblocks[0].build()
     assert block['attribute'] == 'LS-CANCEL'

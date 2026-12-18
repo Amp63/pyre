@@ -6,6 +6,10 @@ def pytest_addoption(parser):
         '--live', action='store_true', default=False,
         help='Run tests that need Minecraft running with the CodeClient API enabled.'
     )
+    parser.addoption(
+        '--record-df', action='store_true', default=False,
+        help='Place the DF corpus in game with CodeClient (swap mode, on a test plot), scan it, and save what DF stores to tests/fixtures/df/.'
+    )
 
 
 def pytest_configure(config):

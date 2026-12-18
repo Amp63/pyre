@@ -91,7 +91,7 @@ class Particle(CodeItem):
             sub_data['roll'] = roll
         
         if material is not None:
-            sub_data['material'] = material
+            sub_data['material'] = strip_minecraft_prefix(material).upper()  # DF stores Bukkit material names (e.g. 'STONE')
 
         if power is not None:
             sub_data['power'] = power

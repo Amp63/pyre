@@ -1,0 +1,174 @@
+{
+  "recorded_at": "2026-12-18T20:15:52+00:00",
+  "template": {
+    "blocks": [
+      {
+        "id": "block",
+        "block": "func",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "False",
+                  "tag": "Is Hidden",
+                  "action": "dynamic",
+                  "block": "func"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "data": "df repeats_and_select"
+      },
+      {
+        "id": "block",
+        "block": "repeat",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "j",
+                  "scope": "line"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "num",
+                "data": {
+                  "name": "10"
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "Multiple"
+      },
+      {
+        "id": "bracket",
+        "direct": "open",
+        "type": "repeat"
+      },
+      {
+        "id": "block",
+        "block": "select_obj",
+        "args": {
+          "items": []
+        },
+        "action": "AllPlayers"
+      },
+      {
+        "id": "bracket",
+        "direct": "close",
+        "type": "repeat"
+      },
+      {
+        "id": "block",
+        "block": "repeat",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "var",
+                "data": {
+                  "name": "x",
+                  "scope": "line"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "num",
+                "data": {
+                  "name": "5"
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "While",
+        "subAction": "<"
+      },
+      {
+        "id": "bracket",
+        "direct": "open",
+        "type": "repeat"
+      },
+      {
+        "id": "block",
+        "block": "control",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Ticks",
+                  "tag": "Time Unit",
+                  "action": "Wait",
+                  "block": "control"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "Wait"
+      },
+      {
+        "id": "bracket",
+        "direct": "close",
+        "type": "repeat"
+      },
+      {
+        "id": "block",
+        "block": "select_obj",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "item",
+                "data": {
+                  "item": "{DF_NBT:5023,count:1,id:\"minecraft:diamond\"}"
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "Has Any Item",
+                  "tag": "Check Mode",
+                  "action": "HasItem",
+                  "block": "if_player"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "action": "PlayersCond",
+        "subAction": "HasItem",
+        "attribute": "NOT"
+      }
+    ]
+  }
+}

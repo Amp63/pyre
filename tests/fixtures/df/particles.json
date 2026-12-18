@@ -1,0 +1,125 @@
+{
+  "recorded_at": "2026-12-18T20:15:52+00:00",
+  "template": {
+    "blocks": [
+      {
+        "id": "block",
+        "block": "func",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 0,
+                "id": "bl_tag",
+                "data": {
+                  "option": "False",
+                  "tag": "Is Hidden",
+                  "action": "dynamic",
+                  "block": "func"
+                }
+              },
+              "slot": 26
+            }
+          ]
+        },
+        "data": "df particles"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 1,
+                "id": "part",
+                "data": {
+                  "mappingVersion": 0,
+                  "particle": "minecraft:dust",
+                  "cluster": {
+                    "amount": 1,
+                    "horizontal": 0.0,
+                    "vertical": 0.0
+                  },
+                  "data": {
+                    "rgb": 16711680,
+                    "colorVariation": 0,
+                    "size": 1.5,
+                    "sizeVariation": 0
+                  }
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "loc",
+                "data": {
+                  "isBlock": false,
+                  "loc": {
+                    "x": 1.0,
+                    "y": 2.0,
+                    "z": 3.0,
+                    "pitch": 0.0,
+                    "yaw": 0.0
+                  }
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "Particle"
+      },
+      {
+        "id": "block",
+        "block": "player_action",
+        "args": {
+          "items": [
+            {
+              "item": {
+                "version": 1,
+                "id": "part",
+                "data": {
+                  "mappingVersion": 0,
+                  "particle": "minecraft:cloud",
+                  "cluster": {
+                    "amount": 5,
+                    "horizontal": 0.5,
+                    "vertical": 0.0
+                  },
+                  "data": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "motionVariation": 0
+                  }
+                }
+              },
+              "slot": 0
+            },
+            {
+              "item": {
+                "version": 0,
+                "id": "loc",
+                "data": {
+                  "isBlock": false,
+                  "loc": {
+                    "x": 1.0,
+                    "y": 2.0,
+                    "z": 3.0,
+                    "pitch": 0.0,
+                    "yaw": 0.0
+                  }
+                }
+              },
+              "slot": 1
+            }
+          ]
+        },
+        "action": "Particle"
+      }
+    ]
+  }
+}
