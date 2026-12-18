@@ -1,5 +1,5 @@
 import dataclasses
-from dfpyre.util.util import is_number, to_valid_identifier
+from dfpyre.util.util import is_number, to_valid_identifier, PyreException
 from dfpyre.core.items import *
 from dfpyre.core.actiondump import get_default_tags
 from dfpyre.core.codeblock import CodeBlock, CONDITIONAL_CODEBLOCKS, TARGET_CODEBLOCKS, EVENT_CODEBLOCKS
