@@ -1,3 +1,4 @@
+import pytest
 from dfpyre import *
 
 
@@ -18,6 +19,7 @@ def test_basic():
     assert len(t.codeblocks) == init_codeblocks+5, 'Mismatched number of added codeblocks.'
 
 
+@pytest.mark.live
 def test_send():
     t = DFTemplate.from_code(TEMPLATE_CODE)
     assert t.build_and_send() == 0
