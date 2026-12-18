@@ -95,3 +95,17 @@ def to_valid_identifier_noparen(s: str):
     """
     s = re.sub(r'\(.*\)', '', s)  # Remove anything in parenthesis
     return to_valid_identifier(s)
+
+
+def add_minecraft_prefix(s: str):
+    """Adds 'minecraft:' to the start of a string if it's not there already"""
+
+    if not s.startswith('minecraft:'):
+        return 'minecraft:' + s
+    return s
+
+
+def strip_minecraft_prefix(s: str):
+    """Removes 'minecraft:' from the start of a string if it exists"""
+
+    return s.removeprefix('minecraft:')

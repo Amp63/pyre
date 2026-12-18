@@ -4,6 +4,7 @@ from typing import Any
 
 class CodeItem(ABC):
     type = '_codeitem'
+    version = 0
 
     def __init__(self, slot: int|None):
         self.slot = slot

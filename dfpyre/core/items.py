@@ -9,10 +9,11 @@ import websocket
 from mcitemlib.itemlib import Item as NbtItem, MCItemlibException
 from rapidnbt import DoubleTag, StringTag, CompoundTag
 from dfpyre.util.style import is_ampersand_coded, ampersand_to_minimessage
-from dfpyre.util.util import PyreException, warn, is_number, COL_SUCCESS, COL_ERROR, COL_RESET
+from dfpyre.util.util import PyreException, warn, is_number, add_minecraft_prefix, strip_minecraft_prefix, COL_SUCCESS, COL_ERROR, COL_RESET
 from dfpyre.util.codeitem import CodeItem, add_slot
 from dfpyre.export.particle_item import Particle
-from dfpyre.gen.action_literals import GAME_VALUE_NAME, SOUND_NAME, POTION_NAME
+from dfpyre.gen.action_literals import GAME_VALUE_NAME, SOUND_NAME, SOUND_ID, POTION_NAME, POTION_ID
+from dfpyre.core.actiondump import ACTIONDUMP
 
 
 VAR_ITEM_TYPES = [
@@ -28,6 +29,11 @@ PARAMETER_TYPE_LOOKUP = ['txt', 'comp', 'num', 'loc', 'vec', 'snd', 'part', 'pot
 
 VAR_SHORTHAND_REGEX = r'^\$([gsli]) (.+)$'
 VAR_SCOPE_LOOKUP = {'g': 'unsaved', 's': 'saved', 'l': 'local', 'i': 'line'}
+
+ALL_SOUND_NAMES = set(ACTIONDUMP.sound_names_by_id.values())
+ALL_POTION_NAMES = set(ACTIONDUMP.potion_names_by_id.values())
+SOUND_IDS_BY_NAME = {v: k for k, v in ACTIONDUMP.sound_names_by_id.items()}
+POTION_IDS_BY_NAME = {v: k for k, v in ACTIONDUMP.potion_names_by_id.items()}
 
 CODECLIENT_URL = 'ws://localhost:31375'
 
@@ -55,13 +61,14 @@ class String(CodeItem):
     Represents a DiamondFire string object. (`txt`)
     """
     type = 'txt'
+    version = 0
 
     def __init__(self, value: str, slot: int|None=None):
         super().__init__(slot)
         self.value = value
     
     def format(self, slot: int|None):
-        formatted_dict = {"item": {"id": self.type, "data": {"name": self.value}}}
+        formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"name": self.value}}}
         add_slot(formatted_dict, self.slot or slot)
         return formatted_dict
     
@@ -76,6 +83,7 @@ class Text(CodeItem):
     Represents a DiamondFire styled text object (`comp`)
     """
     type = 'comp'
+    version = 0
 
     def __init__(self, value: str, slot: int|None=None):
         super().__init__(slot)
@@ -85,7 +93,7 @@ class Text(CodeItem):
         self.value = value
     
     def format(self, slot: int|None):
-      formatted_dict = {"item": {"id": self.type, "data": {"name": self.value}}}
+      formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"name": self.value}}}
       add_slot(formatted_dict, self.slot or slot)
       return formatted_dict
 
@@ -98,13 +106,14 @@ class Number(CodeItem):
     Represents a DiamondFire number object.
     """
     type = 'num'
+    version = 0
 
     def __init__(self, num: int|float|str, slot: int|None=None):
         super().__init__(slot)
         self.value = num
     
     def format(self, slot: int|None):
-        formatted_dict = {"item": {"id": self.type, "data": {"name": str(self.value)}}}
+        formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"name": str(self.value)}}}
         add_slot(formatted_dict, self.slot or slot)
         return formatted_dict
 
@@ -231,6 +240,7 @@ class Location(CodeItem):
     Represents a DiamondFire location object.
     """
     type = 'loc'
+    version = 0
 
     def __init__(self, x: float=0, y: float=0, z: float=0, pitch: float=0, yaw: float=0, slot: int | None=None):
         super().__init__(slot)
@@ -242,6 +252,7 @@ class Location(CodeItem):
     
     def format(self, slot: int|None):
         formatted_dict =  {"item": {
+            "version": self.version,
             "id": self.type,
             "data": {
                 "isBlock": False,
@@ -268,6 +279,7 @@ class Variable(CodeItem):
     Represents a DiamondFire variable object.
     """
     type = 'var'
+    version = 0
 
     def __init__(self, name: str, scope: Literal['unsaved', 'game', 'saved', 'local', 'line']='unsaved', slot: int | None=None):
         super().__init__(slot)
@@ -278,7 +290,7 @@ class Variable(CodeItem):
         self.scope = scope
 
     def format(self, slot: int|None):
-        formatted_dict = {"item": {"id": self.type,"data": {"name": self.name, "scope": self.scope}}}
+        formatted_dict = {"item": {"version": self.version, "id": self.type,"data": {"name": self.name, "scope": self.scope}}}
         add_slot(formatted_dict, self.slot or slot)
         return formatted_dict
 
@@ -293,18 +305,28 @@ class Sound(CodeItem):
     Represents a DiamondFire sound object.
     """
     type = 'snd'
+    version = 1
 
-    def __init__(self, name: SOUND_NAME, pitch: float=1.0, vol: float=2.0, slot: int | None=None):
+    def __init__(self, name_or_id: SOUND_NAME | SOUND_ID, pitch: float=1.0, vol: float=2.0, slot: int | None=None):
         super().__init__(slot)
-        if name not in set(SOUND_NAME.__args__):
-            warn(f'Sound name "{name}" not found.')
-        
-        self.name = name
+
+        # Check for unrecognized sound
+        name_or_id = strip_minecraft_prefix(name_or_id)
+        if name_or_id not in ALL_SOUND_NAMES and name_or_id not in ACTIONDUMP.sound_names_by_id:
+            warn(f'Sound "{name_or_id}" not found.')
+
+        if name_or_id in ALL_SOUND_NAMES:
+            # Convert sound names into ids
+            self.sound_id = SOUND_IDS_BY_NAME[name_or_id]
+        else:
+            self.sound_id = name_or_id
+        self.sound_id = add_minecraft_prefix(self.sound_id)
+
         self.pitch = pitch
         self.vol = vol
 
     def format(self, slot: int|None):
-        formatted_dict = {"item": {"id": self.type,"data": {"sound": self.name, "pitch": self.pitch, "vol": self.vol}}}
+        formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"mappingVersion": 0, "sound": self.sound_id, "pitch": self.pitch, "vol": self.vol}}}
         add_slot(formatted_dict, self.slot or slot)
         return formatted_dict
 
@@ -319,19 +341,28 @@ class Potion(CodeItem):
     Represents a DiamondFire potion object.
     """
     type = 'pot'
+    version = 1
 
-    def __init__(self, name: POTION_NAME, dur: int=1000000, amp: int=0, slot: int | None=None):
+    def __init__(self, name_or_id: POTION_NAME | POTION_ID, dur: int=1000000, amp: int=0, slot: int | None=None):
         super().__init__(slot)
 
-        if name not in set(POTION_NAME.__args__):
-            warn(f'Potion name "{name}" not found.')
+        # Check for unrecognized potion
+        name_or_id = strip_minecraft_prefix(name_or_id) 
+        if name_or_id not in ALL_POTION_NAMES and name_or_id not in ACTIONDUMP.potion_names_by_id:
+            warn(f'Potion "{name_or_id}" not found.')
         
-        self.name = name
+        if name_or_id in ALL_POTION_NAMES:
+            # Convert potion names into ids
+            self.potion_id = POTION_IDS_BY_NAME[name_or_id]
+        else:
+            self.potion_id = name_or_id
+        self.potion_id = add_minecraft_prefix(self.potion_id)
+        
         self.dur = dur
         self.amp = amp
     
     def format(self, slot: int|None):
-        formatted_dict = {"item": {"id": self.type,"data": {"pot": self.name, "dur": self.dur, "amp": self.amp}}}
+        formatted_dict = {"item": {"version": self.version, "id": self.type,"data": {"mappingVersion": 0, "pot": self.potion_id, "dur": self.dur, "amp": self.amp}}}
         add_slot(formatted_dict, self.slot or slot)
         return formatted_dict
 
@@ -346,6 +377,7 @@ class GameValue(CodeItem):
     Represents a DiamondFire game value object.
     """
     type = 'g_val'
+    version = 0
 
     def __init__(self, name: GAME_VALUE_NAME, target: str='Default', slot: int | None=None):
         super().__init__(slot)
@@ -357,7 +389,7 @@ class GameValue(CodeItem):
         self.target = target
     
     def format(self, slot: int|None):
-        formatted_dict = {"item": {"id": self.type, "data": {"type": self.name, "target": self.target}}}
+        formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"type": self.name, "target": self.target}}}
         add_slot(formatted_dict, self.slot or slot)
         return formatted_dict
 
@@ -370,6 +402,7 @@ class Vector(CodeItem):
     Represents a DiamondFire vector object.
     """
     type = 'vec'
+    version = 0
 
     def __init__(self, x: float=0.0, y: float=0.0, z: float=0.0, slot: int | None=None):
         super().__init__(slot)
@@ -378,7 +411,7 @@ class Vector(CodeItem):
         self.z = float(z)
     
     def format(self, slot: int|None):
-        formatted_dict = {"item": {"id": self.type, "data": {"x": self.x, "y": self.y, "z": self.z}}}
+        formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"x": self.x, "y": self.y, "z": self.z}}}
         add_slot(formatted_dict, self.slot or slot)
         return formatted_dict
 
@@ -411,6 +444,7 @@ class Parameter(CodeItem):
     Represents a DiamondFire parameter object.
     """
     type = 'pn_el'
+    version = 0
 
     def __init__(self, name: str, param_type: ParameterType, plural: bool=False, optional: bool=False, 
                  description: str="", note: str="", default_value=None, slot: int | None=None):
@@ -425,6 +459,7 @@ class Parameter(CodeItem):
     
     def format(self, slot: int):
         formatted_dict = {"item": {
+            "version": self.version,
             "id": self.type,
             "data": {
                 "name": self.name,
@@ -459,13 +494,14 @@ class _Tag(CodeItem):
     Represents a CodeBlock action tag.
     """
     type = 'bl_tag'
+    version = 0
 
     def __init__(self, tag_data: dict, slot: int | None=None):
         super().__init__(slot)
         self.tag_data = tag_data
     
     def format(self, slot: int|None):
-        formatted_dict = {"item": {"id": self.type, "data": self.tag_data}}
+        formatted_dict = {"item": {"version": self.version, "id": self.type, "data": self.tag_data}}
         add_slot(formatted_dict, self.slot or slot)
         return formatted_dict
 

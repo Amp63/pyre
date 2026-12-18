@@ -43,7 +43,7 @@ def generate_particle_method(par_entry: ParticleEntry) -> str:
         parameter_list=parameter_list_joined,
         parameter_docstrings=docstrings_joined,
         class_name=CLASS_NAME,
-        particle_name=par_entry.name,
+        particle_id=par_entry.id,
         argument_list=argument_list_joined
     )
 

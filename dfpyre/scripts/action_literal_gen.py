@@ -27,10 +27,22 @@ def generate_action_literals():
         generated_lines.append(literal_line)
     
     game_value_names = list(ACTIONDUMP.game_values.keys())
+
+    sound_names = list(ACTIONDUMP.sound_names_by_id.values())
+    sound_ids = list(ACTIONDUMP.sound_names_by_id.keys())
+    potion_names = list(ACTIONDUMP.potion_names_by_id.values())
+    potion_ids = list(ACTIONDUMP.potion_names_by_id.keys())
+    particle_names = list(ACTIONDUMP.particle_names_by_id.values())
+    particle_ids = list(ACTIONDUMP.particle_names_by_id.keys())
+
     generated_lines += [
         f'GAME_VALUE_NAME = Literal{str(game_value_names)}',
-        f'SOUND_NAME = Literal{str(ACTIONDUMP.sound_names)}',
-        f'POTION_NAME = Literal{str(ACTIONDUMP.potion_names)}',
+        f'SOUND_NAME = Literal{str(sound_names)}',
+        f'SOUND_ID = Literal{str(sound_ids)}',
+        f'POTION_NAME = Literal{str(potion_names)}',
+        f'POTION_ID = Literal{str(potion_ids)}',
+        f'PARTICLE_NAME = Literal{str(particle_names)}',
+        f'PARTICLE_ID = Literal{str(particle_ids)}',
         f'SUBACTION = Literal{list(SUBACTION_LOOKUP.keys())}'
     ]
     

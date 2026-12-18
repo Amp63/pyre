@@ -130,6 +130,7 @@ PARAM_TYPE_LOOKUP = {
     'ENTITY_TYPE': ['Item'],
     'ANY_TYPE': ['ArgValue'],
     'BLOCK_TAG': ['DFString'],
+    'DIALOG': ['Variable'],  # Note: this could be switched out for a dedicated `Dialog` class later
     'NONE': ['None'],
 }
 

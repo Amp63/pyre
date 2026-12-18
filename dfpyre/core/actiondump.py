@@ -32,7 +32,7 @@ CODEBLOCK_ID_LOOKUP = {
 }
 
 
-VariableType = Literal['VARIABLE', 'NUMBER', 'TEXT', 'COMPONENT', 'ANY_TYPE', 'DICT', 'LIST', 'LOCATION', 'NONE', 'SOUND', 'PARTICLE', 'VECTOR', 'POTION', 'ITEM']
+VariableType = Literal['VARIABLE', 'NUMBER', 'TEXT', 'COMPONENT', 'ANY_TYPE', 'DICT', 'LIST', 'LOCATION', 'NONE', 'SOUND', 'PARTICLE', 'VECTOR', 'POTION', 'ITEM', 'DIALOG']
 
 
 @dataclass
@@ -94,9 +94,10 @@ class ActiondumpResult:
     codeblock_data: dict[str, CodeblockDataEntry]
     action_data: dict[str, dict[str, ActionDataEntry]]
     particle_data: list[ParticleEntry]
+    particle_names_by_id: dict[str, str]
     game_values: dict[str, VariableType]
-    sound_names: list[str]
-    potion_names: list[str]
+    sound_names_by_id: dict[str, str]
+    potion_names_by_id: dict[str, str]
 
 
 def parse_action_tags(action_data: dict):
@@ -265,6 +266,7 @@ def parse_action_data(raw_action_data: list[dict]):
 
 def parse_particle_data(raw_particle_data: list[dict]):
     particle_entries: list[ParticleEntry] = []
+    particle_names_by_id: dict[str, str] = {}
 
     for par_data in raw_particle_data:
         category = par_data['category']
@@ -285,9 +287,13 @@ def parse_particle_data(raw_particle_data: list[dict]):
         
         icon_head_data: str | None = icon.get('head')
 
+        par_id = par_data['particleId']
+        par_name = icon['name']
+        particle_names_by_id[par_id] = par_name
+
         par_entry = ParticleEntry(
-            par_data['particle'],
-            icon['name'],
+            par_id,
+            par_name,
             category,
             par_data['fields'],
             additional_info,
@@ -297,7 +303,7 @@ def parse_particle_data(raw_particle_data: list[dict]):
         )
         particle_entries.append(par_entry)
     
-    return particle_entries
+    return particle_entries, particle_names_by_id
 
 
 def parse_actiondump() -> ActiondumpResult:
@@ -310,28 +316,33 @@ def parse_actiondump() -> ActiondumpResult:
 
     codeblock_data = parse_codeblock_data(actiondump['codeblocks'])
     all_action_data = parse_action_data(actiondump['actions'])
-    particle_data = parse_particle_data(actiondump['particles'])
+    particle_data, particle_names_by_id = parse_particle_data(actiondump['particles'])
         
     game_values: dict[str, VariableType] = {}
     for game_value in actiondump['gameValues']:
         icon = game_value['icon']
         game_values[icon['name']] = icon['returnType']
 
-    sound_names: list[str] = []
+    sound_names_by_id: dict[str, str] = {}
     for sound in actiondump['sounds']:
-        sound_names.append(sound['icon']['name'])
+        sound_id = sound['soundId']
+        sound_name = sound['icon']['name']
+        sound_names_by_id[sound_id] = sound_name
     
-    potion_names: list[str] = []
+    potion_names_by_id: dict[str, str] = {}
     for potion in actiondump['potions']:
-        potion_names.append(potion['icon']['name'])
+        pot_id = potion['potionId']
+        pot_name = potion['icon']['name']
+        potion_names_by_id[pot_id] = pot_name
     
     return ActiondumpResult(
         codeblock_data=codeblock_data,
         action_data=all_action_data,
         particle_data=particle_data,
+        particle_names_by_id=particle_names_by_id,
         game_values=game_values,
-        sound_names=sound_names,
-        potion_names=potion_names
+        sound_names_by_id=sound_names_by_id,
+        potion_names_by_id=potion_names_by_id
     )
 
 

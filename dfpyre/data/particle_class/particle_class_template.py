@@ -1,4 +1,12 @@
+from dfpyre.util.util import warn, add_minecraft_prefix, strip_minecraft_prefix
 from dfpyre.util.codeitem import CodeItem, add_slot
+from dfpyre.core.actiondump import ACTIONDUMP
+from dfpyre.gen.action_literals import PARTICLE_NAME, PARTICLE_ID
+
+
+ALL_PARTICLE_NAMES = set(ACTIONDUMP.particle_names_by_id.values())
+ALL_PARTICLE_IDS = set(ACTIONDUMP.particle_names_by_id.keys())
+PARTICLE_IDS_BY_NAME = {v: k for k, v in ACTIONDUMP.particle_names_by_id.items()}
 
 
 def _parse_color_value(color: tuple[int, int, int] | str):
@@ -16,9 +24,10 @@ class Particle(CodeItem):
     Represents a DiamondFire particle object.
     """
     type = 'part'
+    version = 1
     
     def __init__(
-            self, particle_name: str,
+            self, name_or_id: PARTICLE_NAME | PARTICLE_ID,
             amount: int=1, horizontal_spread: float=0.0, vertical_spread: float=0.0, 
             size: float=None, size_variation: int=None,
             motion: tuple[float, float, float]=None, motion_variation: int=None,
@@ -33,6 +42,19 @@ class Particle(CodeItem):
             slot: int | None=None
         ):
         super().__init__(slot)
+
+        name_or_id = strip_minecraft_prefix(name_or_id)
+        if name_or_id not in ALL_PARTICLE_NAMES and name_or_id not in ALL_PARTICLE_IDS:
+            warn(f'Particle "{name_or_id}" not found.')
+
+        par_id = name_or_id
+        if name_or_id in ALL_PARTICLE_NAMES:
+            # Convert particle names into ids
+            par_id = PARTICLE_IDS_BY_NAME[name_or_id]
+        else:
+            par_id = name_or_id
+        par_id = add_minecraft_prefix(par_id)
+
 
         sub_data = {}
 
@@ -81,19 +103,20 @@ class Particle(CodeItem):
             sub_data['burstImpulse'] = burst_impulse
         
         self.particle_data = {
-            'particle': particle_name,
+            'mappingVersion': 0,
+            'particle': par_id,
             'cluster': {'amount': amount, 'horizontal': horizontal_spread, 'vertical': vertical_spread},
             'data': sub_data
         }
     
     @staticmethod
     def from_data(particle_data: dict, slot: int|None):
-        p = Particle('temp', slot=slot)
+        p = Particle('dust', slot=slot)
         p.particle_data = particle_data
         return p
     
     def format(self, slot: int|None):
-        formatted_dict = {"item": {"id": self.type, "data": self.particle_data}}
+        formatted_dict = {"item": {"version": self.version, "id": self.type, "data": self.particle_data}}
         add_slot(formatted_dict, self.slot or slot)
         return formatted_dict
 

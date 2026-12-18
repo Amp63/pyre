@@ -5,4 +5,4 @@
         :param float horizontal_spread: The horizontal spread for the effect.
         :param float vertical_spread: The vertical spread for the effect.{parameter_docstrings}
         """
-        return {class_name}('{particle_name}', amount, horizontal_spread, vertical_spread{argument_list})
+        return {class_name}('{particle_id}', amount, horizontal_spread, vertical_spread{argument_list})

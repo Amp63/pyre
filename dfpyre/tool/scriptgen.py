@@ -1,7 +1,8 @@
 import dataclasses
-from dfpyre.util.util import is_number, to_valid_identifier, PyreException
+import re
+from dfpyre.util.util import is_number, to_valid_identifier, strip_minecraft_prefix, PyreException
 from dfpyre.core.items import *
-from dfpyre.core.actiondump import get_default_tags
+from dfpyre.core.actiondump import get_default_tags, ACTIONDUMP
 from dfpyre.core.codeblock import CodeBlock, CONDITIONAL_CODEBLOCKS, TARGET_CODEBLOCKS, EVENT_CODEBLOCKS
 from dfpyre.gen.action_gen_data import get_method_name_and_aliases
 
@@ -81,6 +82,10 @@ def str_literal(s: str) -> str:
     return "'" + escape(s) + "'"
 
 
+def convert_id_str(s: str) -> str:
+    return str_literal(strip_minecraft_prefix(s))
+
+
 def particle_to_string(class_name: str, particle_item: Particle, slot_argument: str):
     argument_list: list[str] = []
 
@@ -111,10 +116,28 @@ def particle_to_string(class_name: str, particle_item: Particle, slot_argument: 
             color_tuple = convert_color(value)
             argument_list.append(f'fade_color={color_tuple}')
 
-    particle_name = particle_item.particle_data['particle']
+    particle_id = strip_minecraft_prefix(particle_item.particle_data['particle'])
+    particle_name = ACTIONDUMP.particle_names_by_id[particle_id]
+    particle_name = re.sub(r'[^a-zA-Z0-9_]', '', particle_name)
 
     argument_list_joined = ', '.join(argument_list)
     return f'{class_name}.{particle_name}({argument_list_joined}{slot_argument})'
+
+
+def parameter_to_string(class_name: str, param_item: Parameter, slot_argument: str, flags: GeneratorFlags):
+    param_type_class_name = param_item.param_type.__class__.__name__
+    param_args = [str_literal(param_item.name), f'{param_type_class_name}.{param_item.param_type.name}']
+    if param_item.plural:
+        param_args.append('plural=True')
+    if param_item.optional:
+        param_args.append('optional=True')
+        if param_item.default_value is not None:
+            param_args.append(f'default_value={argument_item_to_string(flags, param_item.default_value)}')
+    if param_item.description:
+        param_args.append(f"description={str_literal(param_item.description)}")
+    if param_item.note:
+        param_args.append(f"note={str_literal(param_item.note)}")
+    return f'{class_name}({", ".join(param_args)}{slot_argument})'
 
 
 def argument_item_to_string(flags: GeneratorFlags, arg_item: CodeItem) -> str: 
@@ -159,13 +182,13 @@ def argument_item_to_string(flags: GeneratorFlags, arg_item: CodeItem) -> str:
         return f"{class_name}('{name}', '{arg_item.scope}'{slot_argument})"
     
     if isinstance(arg_item, Sound):
-        return f"{class_name}({str_literal(arg_item.name)}, {arg_item.pitch}, {arg_item.vol}{slot_argument})"
+        return f"{class_name}({convert_id_str(arg_item.sound_id)}, {arg_item.pitch}, {arg_item.vol}{slot_argument})"
     
     if isinstance(arg_item, Particle):
         return particle_to_string(class_name, arg_item, slot_argument)
     
     if isinstance(arg_item, Potion):
-        return f"{class_name}({str_literal(arg_item.name)}, {arg_item.dur}, {arg_item.amp}{slot_argument})"
+        return f"{class_name}({convert_id_str(arg_item.potion_id)}, {arg_item.dur}, {arg_item.amp}{slot_argument})"
     
     if isinstance(arg_item, GameValue):
         name = str_literal(arg_item.name)
@@ -174,22 +197,10 @@ def argument_item_to_string(flags: GeneratorFlags, arg_item: CodeItem) -> str:
         return f"{class_name}({name}, '{arg_item.target}'{slot_argument})"
     
     if isinstance(arg_item, Parameter):
-        param_type_class_name = arg_item.param_type.__class__.__name__
-        param_args = [str_literal(arg_item.name), f'{param_type_class_name}.{arg_item.param_type.name}']
-        if arg_item.plural:
-            param_args.append('plural=True')
-        if arg_item.optional:
-            param_args.append('optional=True')
-            if arg_item.default_value is not None:
-                param_args.append(f'default_value={argument_item_to_string(flags, arg_item.default_value)}')
-        if arg_item.description:
-            param_args.append(f"description={str_literal(arg_item.description)}")
-        if arg_item.note:
-            param_args.append(f"note={str_literal(arg_item.note)}")
-        return f'{class_name}({", ".join(param_args)}{slot_argument})'
-    
+        return parameter_to_string(class_name, arg_item, slot_argument, flags)
+
     if isinstance(arg_item, Vector):
-        return f'{class_name}({arg_item.x}, {arg_item.y}, {arg_item.z}{slot_argument})'
+        return f'{class_name}({arg_item.x}, {arg_item.y}, {arg_item.z}{slot_argument})'      
 
 
 def string_to_python_name(string: str) -> str:
@@ -319,7 +330,6 @@ def generate_script(codeblocks: list[CodeBlock], flags: GeneratorFlags) -> str:
     indent_level -= 1
     add_script_line(flags, script_lines, indent_level, '])')  # add final closing brackets
 
-    # Add `.build_and_send()` if necessary
     if flags.build_and_send:
         script_lines[-1] += '.build_and_send()'
     
