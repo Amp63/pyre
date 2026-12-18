@@ -60,7 +60,7 @@ def test_subaction_lookup_points_to_real_actions():
 
 
 def test_every_condition_has_a_subaction():
-    """Catches conditions added in a new patch that are missing from subactions.json."""
+    """Every current condition must be usable as a sub-action."""
     covered = {tuple(v) for v in SUBACTION_LOOKUP.values()}
     missing = [
         f'{codeblock_type}:{action_name!r}'
@@ -72,8 +72,38 @@ def test_every_condition_has_a_subaction():
 
 
 def test_subaction_literal_matches_lookup():
-    """action_literals.py must be regenerated after editing subactions.json."""
+    """action_literals.py must be regenerated after the actiondump changes."""
     assert set(action_literals.SUBACTION.__args__) == set(SUBACTION_LOOKUP)
+
+
+@pytest.mark.parametrize('codeblock_type,action_name,expected_id', [
+    ('if_player', 'IsNear', 'PIsNear'),                 # alias
+    ('if_player', 'HasRoomForItem', 'PHasRoomForItem'), # alias
+    ('if_entity', ' IsRiding ', 'EIsRiding'),           # alias
+    ('if_var', 'ItemEquals', 'VItemEquals'),            # alias
+    ('if_player', ' IsRiding ', ' IsRiding '),          # subAction field
+    ('if_player', 'HasPotion', 'HasPotion'),            # subAction field takes priority over the alias "HasEffect"
+    ('if_var', 'StringMatches', 'StringMatches'),       # subAction field takes priority over the alias " TextMatches "
+    ('if_game', 'IsSigningBook', 'IsSigningBook'),
+])
+def test_condition_sub_action_ids(codeblock_type, action_name, expected_id):
+    # These IDs were verified against what DF stores, using CodeClient recordings
+    assert ACTION_DATA[codeblock_type][action_name].sub_action_id == expected_id
+    assert SUBACTION_LOOKUP[expected_id] == (codeblock_type, action_name)
+
+
+def test_only_conditions_have_sub_action_ids():
+    for codeblock_type, actions in ACTION_DATA.items():
+        for action_name, action in actions.items():
+            is_condition = codeblock_type in {'if_player', 'if_entity', 'if_game', 'if_var'}
+            assert (action.sub_action_id is not None) == is_condition, f'{codeblock_type}:{action_name}'
+
+
+def test_legacy_subactions_map_to_current_ids():
+    from dfpyre.core.actiondump import LEGACY_SUBACTIONS
+    assert LEGACY_SUBACTIONS
+    assert not set(LEGACY_SUBACTIONS) & set(SUBACTION_LOOKUP)
+    assert set(LEGACY_SUBACTIONS.values()) <= set(SUBACTION_LOOKUP)
 
 
 @pytest.mark.parametrize('sub_action', SUBACTION_LOOKUP)

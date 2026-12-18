@@ -1,0 +1,7146 @@
+{
+ "recorded_at": "2026-12-18T20:28:55+00:00",
+ "templates": {
+  "gen player_action 01": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 01"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": " RemoveBossBar "
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": " SetAbsorption "
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Create fog",
+          "tag": "Sky Effect",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "6 segments",
+          "tag": "Bar Style",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Red",
+          "tag": "Bar Color",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetBossBar "
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Darken sky",
+          "tag": "Sky Effect",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "10 segments",
+          "tag": "Bar Style",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pink",
+          "tag": "Bar Color",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetBossBar "
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Both",
+          "tag": "Sky Effect",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "12 segments",
+          "tag": "Bar Style",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blue",
+          "tag": "Bar Color",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetBossBar "
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Create fog",
+          "tag": "Sky Effect",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "20 segments",
+          "tag": "Bar Style",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Green",
+          "tag": "Bar Color",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetBossBar "
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Darken sky",
+          "tag": "Sky Effect",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "6 segments",
+          "tag": "Bar Style",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Yellow",
+          "tag": "Bar Color",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetBossBar "
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Both",
+          "tag": "Sky Effect",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "10 segments",
+          "tag": "Bar Style",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "White",
+          "tag": "Bar Color",
+          "action": " SetBossBar ",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetBossBar "
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Centered",
+          "tag": "Alignment Mode",
+          "action": " SetInvName ",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetInvName "
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Inherit Styles",
+          "action": "ActionBar",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Add spaces",
+          "tag": "Text Value Merging",
+          "action": "ActionBar",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ActionBar"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Top row",
+          "tag": "New Row Position",
+          "action": "AddInvRow",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "AddInvRow"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "AdventureMode"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Swing off arm",
+          "tag": "Animation Arm",
+          "action": "AttackAnimation",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "AttackAnimation"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "BlockDisguise"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "BoostElytra"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ChatStyle"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ClearDispBlock"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ClearHighlighters"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Clear Crafting and Cursor",
+          "action": "ClearInv",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Main inventory",
+          "tag": "Clear Mode",
+          "action": "ClearInv",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ClearInv"
+    }
+   ]
+  },
+  "gen player_action 02": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 02"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Clear Crafting and Cursor",
+          "action": "ClearInv",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Upper inventory",
+          "tag": "Clear Mode",
+          "action": "ClearInv",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ClearInv"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Clear Crafting and Cursor",
+          "action": "ClearInv",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hotbar",
+          "tag": "Clear Mode",
+          "action": "ClearInv",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ClearInv"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Clear Crafting and Cursor",
+          "action": "ClearInv",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Armor",
+          "tag": "Clear Mode",
+          "action": "ClearInv",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ClearInv"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ClearItems"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ClearPotions"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ClearScoreboard"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Close Player Inventory",
+          "action": "CloseInv",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "CloseInv"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Block light tint",
+          "tag": "Environment Option",
+          "action": "ColorEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ColorEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cloud color",
+          "tag": "Environment Option",
+          "action": "ColorEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ColorEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Fog color",
+          "tag": "Environment Option",
+          "action": "ColorEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ColorEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Night vision color",
+          "tag": "Environment Option",
+          "action": "ColorEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ColorEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sky color",
+          "tag": "Environment Option",
+          "action": "ColorEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ColorEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sky light color",
+          "tag": "Environment Option",
+          "action": "ColorEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ColorEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sunrise/sunset color",
+          "tag": "Environment Option",
+          "action": "ColorEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ColorEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Water fog color",
+          "tag": "Environment Option",
+          "action": "ColorEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ColorEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Attack speed",
+          "tag": "Attribute",
+          "action": "CombatAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "CombatAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "CombatAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sweeping damage ratio",
+          "tag": "Attribute",
+          "action": "CombatAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "CombatAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "CombatAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "CountItems"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "CreativeMode"
+    }
+   ]
+  },
+  "gen player_action 03": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 03"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "Damage",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Damage"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisableBlocks"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisguiseShiftVert"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "DispHeadTexture"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "South",
+          "tag": "Ring Direction",
+          "action": "DisplayBellRing",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplayBellRing"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "West",
+          "tag": "Ring Direction",
+          "action": "DisplayBellRing",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplayBellRing"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "East",
+          "tag": "Ring Direction",
+          "action": "DisplayBellRing",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplayBellRing"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayBlock"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Closed",
+          "tag": "Container State",
+          "action": "DisplayBlockOpen",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplayBlockOpen"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayEquipment"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Overwrite Previous Fracture",
+          "action": "DisplayFracture",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplayFracture"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Periodic beam",
+          "tag": "Animation Type",
+          "action": "DisplayGateway",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplayGateway"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayHighlighter"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayHologram"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayLightning"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "DisplayPickup",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplayPickup"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "White",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Orange",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Magenta",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    }
+   ]
+  },
+  "gen player_action 04": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 04"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Light blue",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Yellow",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Lime",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pink",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gray",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Light gray",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cyan",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Purple",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blue",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Brown",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Green",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Red",
+          "tag": "Text Color",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Glowing",
+          "action": "DisplaySignText",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplaySignText"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "EnableBlocks"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ExpandInv"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "FaceLocation"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Safe fall distance",
+          "tag": "Attribute",
+          "action": "FallingAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "FallingAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FallingAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Fall damage multiplier",
+          "tag": "Attribute",
+          "action": "FallingAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "FallingAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FallingAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Stop Flight",
+          "tag": "Flight Mode",
+          "action": "ForceFlight",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ForceFlight"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "GetItemCooldown"
+    }
+   ]
+  },
+  "gen player_action 05": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 05"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "GiveExhaustion"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Levels",
+          "tag": "Give Experience",
+          "action": "GiveExp",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "GiveExp"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Level Percentage",
+          "tag": "Give Experience",
+          "action": "GiveExp",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "GiveExp"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "GiveFood"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "GiveItems"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Show Icon",
+          "action": "GivePotion",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Overwrite Effect",
+          "action": "GivePotion",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ambient",
+          "tag": "Effect Particles",
+          "action": "GivePotion",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "GivePotion"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Show Icon",
+          "action": "GivePotion",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Overwrite Effect",
+          "action": "GivePotion",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "None",
+          "tag": "Effect Particles",
+          "action": "GivePotion",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "GivePotion"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "GiveSaturation"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "Heal"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Maximum absorption health",
+          "tag": "Attribute",
+          "action": "HealthAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "HealthAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HealthAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Armor",
+          "tag": "Attribute",
+          "action": "HealthAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "HealthAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HealthAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Armor toughness",
+          "tag": "Attribute",
+          "action": "HealthAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "HealthAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HealthAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "HurtAnimation"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Instant Respawn",
+          "action": "InstantRespawn",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InstantRespawn"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Explosion knockback resistance",
+          "tag": "Attribute",
+          "action": "KBAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "KBAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "KBAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Explosion knockback resistance",
+          "tag": "Attribute",
+          "action": "KBAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "KBAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "KBAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "Kick"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Add to Current Velocity",
+          "action": "LaunchFwd",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Yaw Only",
+          "tag": "Launch Axis",
+          "action": "LaunchFwd",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LaunchFwd"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "LaunchProj"
+    }
+   ]
+  },
+  "gen player_action 06": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 06"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Add to Current Velocity",
+          "action": "LaunchToward",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Ignore Distance",
+          "action": "LaunchToward",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LaunchToward"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Add to Current Velocity",
+          "action": "LaunchUp",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LaunchUp"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Asynchronous",
+          "tag": "Code Flow",
+          "action": "LoadInv",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LoadInv"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Lock",
+          "tag": "Pitch",
+          "action": "LockDisgRotation",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Lock",
+          "tag": "Yaw",
+          "action": "LockDisgRotation",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LockDisgRotation"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Unlock",
+          "tag": "Pitch",
+          "action": "LockDisgRotation",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Unlock",
+          "tag": "Yaw",
+          "action": "LockDisgRotation",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LockDisgRotation"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Remove Original Entity",
+          "action": "Mimic",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Mimic"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Mining efficiency",
+          "tag": "Attribute",
+          "action": "MiningAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MiningAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiningAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Submerged mining speed",
+          "tag": "Attribute",
+          "action": "MiningAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MiningAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiningAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Luck",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Oxygen bonus",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Burning time",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Camera distance",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Name tag distance",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "MobDisguise"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Flying speed",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Jump strength",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sneaking speed",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Step height",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Movement efficiency",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    }
+   ]
+  },
+  "gen player_action 07": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 07"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Water movement efficiency",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Air drag modifier",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Bounciness",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Friction modifier",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cloud height",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Fog end distance",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Fog start distance",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Moon angle",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sky fog end distance",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sky light factor",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Star angle",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Star brightness",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sun angle",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Water fog end distance",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Water fog start distance",
+          "tag": "Environment Option",
+          "action": "NumEnvOption",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NumEnvOption"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "OpenBlockInv"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "OpenBook"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "OpenDialog"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": "OpenSign",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "OpenSign"
+    }
+   ]
+  },
+  "gen player_action 08": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 08"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "OpenTradeMenu",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "OpenTradeMenu"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "Particle"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ParticleCircle"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ParticleCircleA"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hollow",
+          "tag": "Fill Type",
+          "action": "ParticleCuboid",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ParticleCuboid"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Solid",
+          "tag": "Fill Type",
+          "action": "ParticleCuboid",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ParticleCuboid"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hollow",
+          "tag": "Fill Type",
+          "action": "ParticleCuboidA",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ParticleCuboidA"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Solid",
+          "tag": "Fill Type",
+          "action": "ParticleCuboidA",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ParticleCuboidA"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ParticleLine"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ParticleLineA"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ParticleRay"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ParticleSphere"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ParticleSpiral"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ParticleSpiralA"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Music",
+          "tag": "Sound Source",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayEntitySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Jukebox/Note Blocks",
+          "tag": "Sound Source",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayEntitySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Weather",
+          "tag": "Sound Source",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayEntitySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blocks",
+          "tag": "Sound Source",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayEntitySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hostile Creatures",
+          "tag": "Sound Source",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayEntitySound"
+    }
+   ]
+  },
+  "gen player_action 09": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 09"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Friendly Creatures",
+          "tag": "Sound Source",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayEntitySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Players",
+          "tag": "Sound Source",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayEntitySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ambient/Environment",
+          "tag": "Sound Source",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayEntitySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Voice/Speech",
+          "tag": "Sound Source",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayEntitySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "UI",
+          "tag": "Sound Source",
+          "action": "PlayEntitySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayEntitySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Music",
+          "tag": "Sound Source",
+          "action": "PlaySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Jukebox/Note Blocks",
+          "tag": "Sound Source",
+          "action": "PlaySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Weather",
+          "tag": "Sound Source",
+          "action": "PlaySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blocks",
+          "tag": "Sound Source",
+          "action": "PlaySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hostile Creatures",
+          "tag": "Sound Source",
+          "action": "PlaySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Friendly Creatures",
+          "tag": "Sound Source",
+          "action": "PlaySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Players",
+          "tag": "Sound Source",
+          "action": "PlaySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ambient/Environment",
+          "tag": "Sound Source",
+          "action": "PlaySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Voice/Speech",
+          "tag": "Sound Source",
+          "action": "PlaySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "UI",
+          "tag": "Sound Source",
+          "action": "PlaySound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Music",
+          "tag": "Sound Source",
+          "action": "PlaySoundSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySoundSeq"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Jukebox/Note Blocks",
+          "tag": "Sound Source",
+          "action": "PlaySoundSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySoundSeq"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Weather",
+          "tag": "Sound Source",
+          "action": "PlaySoundSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySoundSeq"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blocks",
+          "tag": "Sound Source",
+          "action": "PlaySoundSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySoundSeq"
+    }
+   ]
+  },
+  "gen player_action 10": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 10"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hostile Creatures",
+          "tag": "Sound Source",
+          "action": "PlaySoundSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySoundSeq"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Friendly Creatures",
+          "tag": "Sound Source",
+          "action": "PlaySoundSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySoundSeq"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Players",
+          "tag": "Sound Source",
+          "action": "PlaySoundSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySoundSeq"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ambient/Environment",
+          "tag": "Sound Source",
+          "action": "PlaySoundSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySoundSeq"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Voice/Speech",
+          "tag": "Sound Source",
+          "action": "PlaySoundSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySoundSeq"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "UI",
+          "tag": "Sound Source",
+          "action": "PlaySoundSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlaySoundSeq"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "PlayerDisguise"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "PromptPurchase"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Entity interaction range",
+          "tag": "Attribute",
+          "action": "ReachAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "ReachAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ReachAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Entity interaction range",
+          "tag": "Attribute",
+          "action": "ReachAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "ReachAttribute",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ReachAttribute"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Top row",
+          "tag": "Row to Remove",
+          "action": "RemoveInvRow",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "RemoveInvRow"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "RemoveItems"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "RemovePotion"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "RemoveScore"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ReplaceItems"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ResourcePack"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "RideEntity",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "RideEntity"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "RmWorldBorder"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "RollbackBlocks"
+    }
+   ]
+  },
+  "gen player_action 11": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 11"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SaveInv"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Styled",
+          "tag": "Number Format",
+          "action": "ScoreDefFormat",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ScoreDefFormat"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blank",
+          "tag": "Number Format",
+          "action": "ScoreDefFormat",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ScoreDefFormat"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Reset",
+          "tag": "Number Format",
+          "action": "ScoreDefFormat",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ScoreDefFormat"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Styled",
+          "tag": "Number Format",
+          "action": "ScoreLineFormat",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ScoreLineFormat"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blank",
+          "tag": "Number Format",
+          "action": "ScoreLineFormat",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ScoreLineFormat"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Reset",
+          "tag": "Number Format",
+          "action": "ScoreLineFormat",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ScoreLineFormat"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Goal",
+          "tag": "Toast Type",
+          "action": "SendAdvancement",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SendAdvancement"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Challenge",
+          "tag": "Toast Type",
+          "action": "SendAdvancement",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SendAdvancement"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Inherit Styles",
+          "action": "SendMessage",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "No spaces",
+          "tag": "Text Value Merging",
+          "action": "SendMessage",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Centered",
+          "tag": "Alignment Mode",
+          "action": "SendMessage",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SendMessage"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Centered",
+          "tag": "Alignment Mode",
+          "action": "SendMessageSeq",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SendMessageSeq"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SendTitle"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SendToPlot"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetAirTicks"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Allow Flight",
+          "action": "SetAllowFlight",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAllowFlight"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "PVP",
+          "action": "SetAllowPVP",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAllowPVP"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetArmor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetArrowsStuck"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetChatTag"
+    }
+   ]
+  },
+  "gen player_action 12": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 12"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Collision",
+          "action": "SetCollidable",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCollidable"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetCompass"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetCursorItem"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Disguise Visible",
+          "action": "SetDisguiseVisible",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDisguiseVisible"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Spawn Death Drops",
+          "action": "SetDropsEnabled",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDropsEnabled"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "SetEntityHidden",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Hidden",
+          "action": "SetEntityHidden",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetEntityHidden"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Off hand",
+          "tag": "Equipment Slot",
+          "action": "SetEquipment",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetEquipment"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Head",
+          "tag": "Equipment Slot",
+          "action": "SetEquipment",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetEquipment"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Chest",
+          "tag": "Equipment Slot",
+          "action": "SetEquipment",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetEquipment"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Legs",
+          "tag": "Equipment Slot",
+          "action": "SetEquipment",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetEquipment"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Feet",
+          "tag": "Equipment Slot",
+          "action": "SetEquipment",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetEquipment"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetExhaustion"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Points",
+          "tag": "Set Experience",
+          "action": "SetExp",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetExp"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Level Percentage",
+          "tag": "Set Experience",
+          "action": "SetExp",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetExp"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetFallDistance"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetFireTicks"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Flying",
+          "action": "SetFlying",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFlying"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetFoodLevel"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Ticking Locked",
+          "action": "SetFreezeTicks",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFreezeTicks"
+    }
+   ]
+  },
+  "gen player_action 13": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 13"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Gliding",
+          "action": "SetGliding",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetGliding"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Allow Hand Crafting",
+          "action": "SetHandCrafting",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetHandCrafting"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetHealth"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetHotbar"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetInventory"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Inventory Kept",
+          "action": "SetInventoryKept",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetInventoryKept"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetInvulTicks"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetItemCooldown"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Heal Player to Max Health",
+          "action": "SetMaxHealth",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetMaxHealth"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetMenuItem"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark blue",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark green",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark aqua",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark red",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark purple",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gold",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gray",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark gray",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blue",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    }
+   ]
+  },
+  "gen player_action 14": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 14"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Green",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Aqua",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Red",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Light purple",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Yellow",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "White",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "None",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Suffix",
+          "tag": "Text Type",
+          "action": "SetNamePrefix",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNamePrefix"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Name Tag Visible",
+          "action": "SetNameVisible",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameVisible"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetPlayerTime"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Clear",
+          "tag": "Weather",
+          "action": "SetPlayerWeather",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPlayerWeather"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Add",
+          "tag": "Effect Mode",
+          "action": "SetPostEffects",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPostEffects"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Remove",
+          "tag": "Effect Mode",
+          "action": "SetPostEffects",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPostEffects"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetRainLevel"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Reduced Debug Info Enabled",
+          "action": "SetReducedDebug",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetReducedDebug"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetRotation"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetSaturation"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetScore"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetScoreObj"
+    }
+   ]
+  },
+  "gen player_action 15": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 15"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Red",
+          "tag": "Type",
+          "action": "SetShoulder",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right",
+          "tag": "Shoulder",
+          "action": "SetShoulder",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetShoulder"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blue",
+          "tag": "Type",
+          "action": "SetShoulder",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right",
+          "tag": "Shoulder",
+          "action": "SetShoulder",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetShoulder"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Green",
+          "tag": "Type",
+          "action": "SetShoulder",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right",
+          "tag": "Shoulder",
+          "action": "SetShoulder",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetShoulder"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cyan",
+          "tag": "Type",
+          "action": "SetShoulder",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right",
+          "tag": "Shoulder",
+          "action": "SetShoulder",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetShoulder"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gray",
+          "tag": "Type",
+          "action": "SetShoulder",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right",
+          "tag": "Shoulder",
+          "action": "SetShoulder",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetShoulder"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Sidebar",
+          "action": "SetSidebar",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetSidebar"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetSkin"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetSlot"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetSlotItem"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetSpawnPoint"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetStatus"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetStingsStuck"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Inherit Styles",
+          "action": "SetTabListInfo",
+          "block": "player_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Add spaces",
+          "tag": "Text Value Merging",
+          "action": "SetTabListInfo",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Footer",
+          "tag": "Player List Field",
+          "action": "SetTabListInfo",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetTabListInfo"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetTickRate"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Add to Current Velocity",
+          "action": "SetVelocity",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVelocity"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetViewDistance"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "On Fire",
+          "action": "SetVisualFire",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVisualFire"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetWorldBorder"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetXPProg"
+    }
+   ]
+  },
+  "gen player_action 16": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 16"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ShiftWorldBorder"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "ShowInv"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "SpectateTarget",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SpectateTarget"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Spectator Collision",
+          "action": "SpectatorCollision",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SpectatorCollision"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SpectatorMode"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Music",
+          "tag": "Sound Source",
+          "action": "StopSound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StopSound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Jukebox/Note Blocks",
+          "tag": "Sound Source",
+          "action": "StopSound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StopSound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Weather",
+          "tag": "Sound Source",
+          "action": "StopSound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StopSound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blocks",
+          "tag": "Sound Source",
+          "action": "StopSound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StopSound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hostile Creatures",
+          "tag": "Sound Source",
+          "action": "StopSound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StopSound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Friendly Creatures",
+          "tag": "Sound Source",
+          "action": "StopSound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StopSound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Players",
+          "tag": "Sound Source",
+          "action": "StopSound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StopSound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ambient/Environment",
+          "tag": "Sound Source",
+          "action": "StopSound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StopSound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Voice/Speech",
+          "tag": "Sound Source",
+          "action": "StopSound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StopSound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "UI",
+          "tag": "Sound Source",
+          "action": "StopSound",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StopSound"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "SurvivalMode"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Keep Velocity",
+          "action": "Teleport",
+          "block": "player_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Keep Current Rotation",
+          "action": "Teleport",
+          "block": "player_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Teleport"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "TpSequence"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "Undisguise"
+    }
+   ]
+  },
+  "gen player_action 17": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen player_action 17"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "WakeUpAnimation"
+    },
+    {
+     "id": "block",
+     "block": "player_action",
+     "args": {
+      "items": []
+     },
+     "action": "WalkSpeed"
+    }
+   ]
+  }
+ }
+}

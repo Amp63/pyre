@@ -99,7 +99,8 @@ CLASS_ALIASES = {
 
 TEMPLATE_OVERRIDES = {
     'repeat': {
-        'While': REPEAT_WHILE_TEMPLATE
+        'While': REPEAT_WHILE_TEMPLATE,
+        'DoWhile': REPEAT_WHILE_TEMPLATE
     },
     'select_obj': {
         'PlayersCond': SELECT_OBJ_SUBACTION_TEMPLATE,

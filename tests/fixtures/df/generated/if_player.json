@@ -1,0 +1,2652 @@
+{
+ "recorded_at": "2026-12-18T20:33:36+00:00",
+ "templates": {
+  "gen if_player 01": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_player 01"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": " IsRiding ",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " IsRiding "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": " NoItemCooldown "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": " StandingOn "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "CanFly"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "CursorItem"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has All Items",
+          "tag": "Check Mode",
+          "action": "HasItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasItem"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Owner",
+          "tag": "Permission",
+          "action": "HasPermission",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasPermission"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Developer",
+          "tag": "Permission",
+          "action": "HasPermission",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasPermission"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Builder",
+          "tag": "Permission",
+          "action": "HasPermission",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasPermission"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_player 02": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_player 02"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Whitelisted",
+          "tag": "Permission",
+          "action": "HasPermission",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasPermission"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Amplifier",
+          "tag": "Check Properties",
+          "action": "HasPotion",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has all effects",
+          "tag": "Check Mode",
+          "action": "HasPotion",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasPotion"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Duration",
+          "tag": "Check Properties",
+          "action": "HasPotion",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has all effects",
+          "tag": "Check Mode",
+          "action": "HasPotion",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasPotion"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Amplifier and duration",
+          "tag": "Check Properties",
+          "action": "HasPotion",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has all effects",
+          "tag": "Check Mode",
+          "action": "HasPotion",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasPotion"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Entire inventory",
+          "tag": "Checked Slots",
+          "action": "PHasRoomForItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Room for All Items",
+          "tag": "Check Mode",
+          "action": "PHasRoomForItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasRoomForItem"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Upper inventory",
+          "tag": "Checked Slots",
+          "action": "PHasRoomForItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Room for All Items",
+          "tag": "Check Mode",
+          "action": "PHasRoomForItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasRoomForItem"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hotbar",
+          "tag": "Checked Slots",
+          "action": "PHasRoomForItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Room for All Items",
+          "tag": "Check Mode",
+          "action": "PHasRoomForItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasRoomForItem"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Armor",
+          "tag": "Checked Slots",
+          "action": "PHasRoomForItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Room for All Items",
+          "tag": "Check Mode",
+          "action": "PHasRoomForItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasRoomForItem"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "HasSlotItem"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_player 03": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_player 03"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "InWorldBorder"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Plot Menu",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Crafting Table",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Chest",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Double Chest",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ender Chest",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Shulker Box",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Barrel",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Furnace (any)",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_player 04": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_player 04"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Furnace",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blast Furnace",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Smoker",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dropper",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dispenser",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Beacon",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hopper",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Anvil",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Brewing Stand",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_player 05": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_player 05"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cartography Table",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Smithing Table",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Loom",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Grindstone",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Stonecutter",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enchanting Table",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Trader Menu (any)",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Villager Menu",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Wandering Trader Menu",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_player 06": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_player 06"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Horse Inventory",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Llama Inventory",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InvOpen"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "IsBlocking"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "IsFlying"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "IsGliding"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "IsGrounded"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Circle",
+          "tag": "Shape",
+          "action": "PHitboxIsNear",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsHitboxNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cube",
+          "tag": "Shape",
+          "action": "PHitboxIsNear",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsHitboxNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Square",
+          "tag": "Shape",
+          "action": "PHitboxIsNear",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsHitboxNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_player 07": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_player 07"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Main hand",
+          "tag": "Hand Slot",
+          "action": "IsHolding",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsHolding"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Off hand",
+          "tag": "Hand Slot",
+          "action": "IsHolding",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsHolding"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Creative",
+          "tag": "Game Mode",
+          "action": "IsInGameMode",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsInGameMode"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Adventure",
+          "tag": "Game Mode",
+          "action": "IsInGameMode",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsInGameMode"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Spectator",
+          "tag": "Game Mode",
+          "action": "IsInGameMode",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsInGameMode"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Detect fluids",
+          "tag": "Fluid Mode",
+          "action": "IsLookingAt",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsLookingAt"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Circle",
+          "tag": "Shape",
+          "action": "PIsNear",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cube",
+          "tag": "Shape",
+          "action": "PIsNear",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Square",
+          "tag": "Shape",
+          "action": "PIsNear",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_player 08": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_player 08"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "IsSneaking"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "IsSprinting"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "IsSwimming"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "IsUsingItem"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Is Wearing All",
+          "tag": "Check Mode",
+          "action": "PIsWearing",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsWearing"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right Hand",
+          "tag": "Main Hand",
+          "action": "MainHandEquals",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MainHandEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "MenuSlotEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Forward (W)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 20
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Backward (S)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 21
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Left (A)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Right (D)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Jump (Space)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Sneak (Left Shift)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Sprint (Left Control)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementKey"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Released",
+          "tag": "Forward (W)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 20
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Released",
+          "tag": "Backward (S)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 21
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Released",
+          "tag": "Left (A)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Released",
+          "tag": "Right (D)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Released",
+          "tag": "Jump (Space)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Released",
+          "tag": "Sneak (Left Shift)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Released",
+          "tag": "Sprint (Left Control)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementKey"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_player 09": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_player 09"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "NameEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "OwnsProduct"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "SlotEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_player",
+     "args": {
+      "items": []
+     },
+     "action": "UsingPack"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  }
+ }
+}

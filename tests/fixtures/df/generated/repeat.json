@@ -1,0 +1,417 @@
+{
+ "recorded_at": "2026-12-18T20:33:01+00:00",
+ "templates": {
+  "gen repeat 01": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen repeat 01"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": []
+     },
+     "action": " Range "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Change Location Rotation",
+          "action": "Adjacent",
+          "block": "repeat"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Include Origin Block",
+          "action": "Adjacent",
+          "block": "repeat"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cardinal (4 blocks)",
+          "tag": "Pattern",
+          "action": "Adjacent",
+          "block": "repeat"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Adjacent"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Change Location Rotation",
+          "action": "Adjacent",
+          "block": "repeat"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Include Origin Block",
+          "action": "Adjacent",
+          "block": "repeat"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Square (8 blocks)",
+          "tag": "Pattern",
+          "action": "Adjacent",
+          "block": "repeat"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Adjacent"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Change Location Rotation",
+          "action": "Adjacent",
+          "block": "repeat"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Include Origin Block",
+          "action": "Adjacent",
+          "block": "repeat"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cube (26 blocks)",
+          "tag": "Pattern",
+          "action": "Adjacent",
+          "block": "repeat"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Adjacent"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False (copy list)",
+          "tag": "Allow List Changes",
+          "action": "ForEach",
+          "block": "repeat"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ForEach"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": []
+     },
+     "action": "ForEachEntry"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": []
+     },
+     "action": "Forever"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": []
+     },
+     "action": "Grid"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": []
+     },
+     "action": "Multiple"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    }
+   ]
+  },
+  "gen repeat 02": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen repeat 02"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Rotate Location",
+          "action": "Path",
+          "block": "repeat"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Path"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Point Locations Inwards",
+          "action": "Sphere",
+          "block": "repeat"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Sphere"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    }
+   ]
+  }
+ }
+}

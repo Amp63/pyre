@@ -1,0 +1,786 @@
+{
+ "recorded_at": "2026-12-18T20:33:36+00:00",
+ "templates": {
+  "gen if_entity 01": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_entity 01"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "EIsRiding",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " IsRiding "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": " StandingOn "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "Exists"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "HasCustomTag"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Amplifier",
+          "tag": "Check Properties",
+          "action": "EHasPotion",
+          "block": "if_entity"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has all effects",
+          "tag": "Check Mode",
+          "action": "EHasPotion",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasPotion"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Duration",
+          "tag": "Check Properties",
+          "action": "EHasPotion",
+          "block": "if_entity"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has all effects",
+          "tag": "Check Mode",
+          "action": "EHasPotion",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasPotion"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Amplifier and duration",
+          "tag": "Check Properties",
+          "action": "EHasPotion",
+          "block": "if_entity"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has all effects",
+          "tag": "Check Mode",
+          "action": "EHasPotion",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasPotion"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "IsCritical"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "IsGrounded"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_entity 02": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_entity 02"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Circle",
+          "tag": "Shape",
+          "action": "EHitboxIsNear",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsHitboxNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cube",
+          "tag": "Shape",
+          "action": "EHitboxIsNear",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsHitboxNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Square",
+          "tag": "Shape",
+          "action": "EHitboxIsNear",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsHitboxNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "IsItem"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "IsMob"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Circle",
+          "tag": "Shape",
+          "action": "EIsNear",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cube",
+          "tag": "Shape",
+          "action": "EIsNear",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Square",
+          "tag": "Shape",
+          "action": "EIsNear",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Exposed",
+          "tag": "Oxidization State",
+          "action": "IsOxidized",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsOxidized"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_entity 03": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_entity 03"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Weathered",
+          "tag": "Oxidization State",
+          "action": "IsOxidized",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsOxidized"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Oxidized",
+          "tag": "Oxidization State",
+          "action": "IsOxidized",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsOxidized"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "IsProj"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "IsSheared"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "IsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "IsVehicle"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": []
+     },
+     "action": "IsWaxed"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_entity",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "ENameEquals",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "NameEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,1324 @@
+{
+ "recorded_at": "2026-12-18T20:33:36+00:00",
+ "templates": {
+  "gen if_var 01": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_var 01"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Block",
+          "tag": "Location Handling",
+          "action": " InRange ",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " InRange "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "!="
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "<"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "<="
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "="
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": ">"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": ">="
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "BlockIsSolid"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Ignore Case",
+          "action": "Contains",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Contains"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_var 02": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_var 02"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "DictHasKey"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has All Keys",
+          "tag": "Check Mode",
+          "action": "DictHasKeys",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DictHasKeys"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "DictValueEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Ignore Case",
+          "action": "EndsWith",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "EndsWith"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Character Drag Filter",
+          "action": "IsFiltered",
+          "block": "if_var"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Character Spacing Filter",
+          "action": "IsFiltered",
+          "block": "if_var"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Caps Filter",
+          "action": "IsFiltered",
+          "block": "if_var"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Swear Filter",
+          "action": "IsFiltered",
+          "block": "if_var"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Link Filter",
+          "action": "IsFiltered",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IsFiltered"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "IsTooltipVisible"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ignore stack size",
+          "tag": "Comparison Mode",
+          "action": "VItemEquals",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ItemEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ignore durability and stack size",
+          "tag": "Comparison Mode",
+          "action": "VItemEquals",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ItemEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Material only",
+          "tag": "Comparison Mode",
+          "action": "VItemEquals",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ItemEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_var 03": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_var 03"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "ItemHasEnchant"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "ItemHasTag"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "ItemIsBlock"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "ItemIsUnbreakable"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has All Values",
+          "tag": "Check Mode",
+          "action": "ListContains",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ListContains"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "ListSizeEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "ListValueEq"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Circle",
+          "tag": "Shape",
+          "action": "LocIsNear",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LocIsNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cube",
+          "tag": "Shape",
+          "action": "LocIsNear",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LocIsNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_var 04": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_var 04"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Square",
+          "tag": "Shape",
+          "action": "LocIsNear",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LocIsNear"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Ignore Case",
+          "action": "StartsWith",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StartsWith"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Ignore Case",
+          "action": "StringMatches",
+          "block": "if_var"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Regular Expressions",
+          "action": "StringMatches",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "StringMatches"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "ValueIsEmpty"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": []
+     },
+     "action": "VarExists"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "String",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Styled Text",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Location",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Item",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_var 05": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_var 05"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "List",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Potion effect",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sound",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Particle",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Vector",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dictionary",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_var",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dialog",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "VarIsType"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  }
+ }
+}

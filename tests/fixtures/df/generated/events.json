@@ -1,0 +1,1589 @@
+{
+ "recorded_at": "2026-12-18T20:32:14+00:00",
+ "templates": {
+  "gen events event AirChange": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "AirChange"
+    }
+   ]
+  },
+  "gen events event BreakBlock": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "BreakBlock"
+    }
+   ]
+  },
+  "gen events event BreakItem": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "BreakItem"
+    }
+   ]
+  },
+  "gen events event ChangeSign": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ChangeSign"
+    }
+   ]
+  },
+  "gen events event ChangeSlot": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ChangeSlot"
+    }
+   ]
+  },
+  "gen events event Chat": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Chat"
+    }
+   ]
+  },
+  "gen events event ClickContainerSlot": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ClickContainerSlot"
+    }
+   ]
+  },
+  "gen events event ClickDialog": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ClickDialog"
+    }
+   ]
+  },
+  "gen events event ClickEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ClickEntity"
+    }
+   ]
+  },
+  "gen events event ClickInvSlot": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ClickInvSlot"
+    }
+   ]
+  },
+  "gen events event ClickMenuSlot": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ClickMenuSlot"
+    }
+   ]
+  },
+  "gen events event ClickPlayer": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ClickPlayer"
+    }
+   ]
+  },
+  "gen events event CloseInv": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "CloseInv"
+    }
+   ]
+  },
+  "gen events event CloudImbuePlayer": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "CloudImbuePlayer"
+    }
+   ]
+  },
+  "gen events event Command": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Command"
+    }
+   ]
+  },
+  "gen events event Consume": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Consume"
+    }
+   ]
+  },
+  "gen events event DamageEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "DamageEntity"
+    }
+   ]
+  },
+  "gen events event Death": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Death"
+    }
+   ]
+  },
+  "gen events event Dismount": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Dismount"
+    }
+   ]
+  },
+  "gen events event DropItem": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "DropItem"
+    }
+   ]
+  },
+  "gen events event EditBook": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "EditBook"
+    }
+   ]
+  },
+  "gen events event EntityDmgPlayer": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "EntityDmgPlayer"
+    }
+   ]
+  },
+  "gen events event EntityKnockback": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "EntityKnockback"
+    }
+   ]
+  },
+  "gen events event Exhaustion": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Exhaustion"
+    }
+   ]
+  },
+  "gen events event Fish": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Fish"
+    }
+   ]
+  },
+  "gen events event HorseJump": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "HorseJump"
+    }
+   ]
+  },
+  "gen events event Jump": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Jump"
+    }
+   ]
+  },
+  "gen events event KillMob": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "KillMob"
+    }
+   ]
+  },
+  "gen events event KillPlayer": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "KillPlayer"
+    }
+   ]
+  },
+  "gen events event Leave": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Leave"
+    }
+   ]
+  },
+  "gen events event LeftClick": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "LeftClick"
+    }
+   ]
+  },
+  "gen events event LeftClickEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "LeftClickEntity"
+    }
+   ]
+  },
+  "gen events event LeftClickPlayer": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "LeftClickPlayer"
+    }
+   ]
+  },
+  "gen events event LoadCrossbow": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "LoadCrossbow"
+    }
+   ]
+  },
+  "gen events event MobKillPlayer": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "MobKillPlayer"
+    }
+   ]
+  },
+  "gen events event Move": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Move"
+    }
+   ]
+  },
+  "gen events event MovementKey": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "MovementKey"
+    }
+   ]
+  },
+  "gen events event PackDecline": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PackDecline"
+    }
+   ]
+  },
+  "gen events event PackLoad": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PackLoad"
+    }
+   ]
+  },
+  "gen events event PickBlock": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PickBlock"
+    }
+   ]
+  },
+  "gen events event PickEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PickEntity"
+    }
+   ]
+  },
+  "gen events event PickUpItem": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PickUpItem"
+    }
+   ]
+  },
+  "gen events event PlaceBlock": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PlaceBlock"
+    }
+   ]
+  },
+  "gen events event PlayerCombust": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PlayerCombust"
+    }
+   ]
+  },
+  "gen events event PlayerDmgPlayer": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PlayerDmgPlayer"
+    }
+   ]
+  },
+  "gen events event PlayerHeal": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PlayerHeal"
+    }
+   ]
+  },
+  "gen events event PlayerResurrect": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PlayerResurrect"
+    }
+   ]
+  },
+  "gen events event PlayerTakeDmg": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "PlayerTakeDmg"
+    }
+   ]
+  },
+  "gen events event ProjDmgPlayer": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ProjDmgPlayer"
+    }
+   ]
+  },
+  "gen events event ProjHit": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ProjHit"
+    }
+   ]
+  },
+  "gen events event Purchase": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Purchase"
+    }
+   ]
+  },
+  "gen events event Respawn": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Respawn"
+    }
+   ]
+  },
+  "gen events event Riptide": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Riptide"
+    }
+   ]
+  },
+  "gen events event ShootBow": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ShootBow"
+    }
+   ]
+  },
+  "gen events event ShootProjectile": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "ShootProjectile"
+    }
+   ]
+  },
+  "gen events event Sneak": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Sneak"
+    }
+   ]
+  },
+  "gen events event StartBreaking": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StartBreaking"
+    }
+   ]
+  },
+  "gen events event StartFly": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StartFly"
+    }
+   ]
+  },
+  "gen events event StartGlide": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StartGlide"
+    }
+   ]
+  },
+  "gen events event StartSpecEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StartSpecEntity"
+    }
+   ]
+  },
+  "gen events event StartSpecPlayer": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StartSpecPlayer"
+    }
+   ]
+  },
+  "gen events event StartSprint": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StartSprint"
+    }
+   ]
+  },
+  "gen events event StopBreaking": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StopBreaking"
+    }
+   ]
+  },
+  "gen events event StopFly": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StopFly"
+    }
+   ]
+  },
+  "gen events event StopGlide": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StopGlide"
+    }
+   ]
+  },
+  "gen events event StopSpecEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StopSpecEntity"
+    }
+   ]
+  },
+  "gen events event StopSpecPlayer": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StopSpecPlayer"
+    }
+   ]
+  },
+  "gen events event StopSprint": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StopSprint"
+    }
+   ]
+  },
+  "gen events event StopUsingItem": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "StopUsingItem"
+    }
+   ]
+  },
+  "gen events event SwapHands": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "SwapHands"
+    }
+   ]
+  },
+  "gen events event TakeKnockback": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "TakeKnockback"
+    }
+   ]
+  },
+  "gen events event TameEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "TameEntity"
+    }
+   ]
+  },
+  "gen events event Teleport": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Teleport"
+    }
+   ]
+  },
+  "gen events event Unsneak": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Unsneak"
+    }
+   ]
+  },
+  "gen events event VehicleJump": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "VehicleJump"
+    }
+   ]
+  },
+  "gen events event VillagerTrade": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "VillagerTrade"
+    }
+   ]
+  },
+  "gen events event Walk": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "event",
+     "args": {
+      "items": []
+     },
+     "action": "Walk"
+    }
+   ]
+  },
+  "gen events entity_event AirChange": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "AirChange"
+    }
+   ]
+  },
+  "gen events entity_event BlockFall": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockFall"
+    }
+   ]
+  },
+  "gen events entity_event EntityCombust": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "EntityCombust"
+    }
+   ]
+  },
+  "gen events entity_event EntityDeath": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "EntityDeath"
+    }
+   ]
+  },
+  "gen events entity_event EntityDmg": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "EntityDmg"
+    }
+   ]
+  },
+  "gen events entity_event EntityDmgEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "EntityDmgEntity"
+    }
+   ]
+  },
+  "gen events entity_event EntityExplode": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "EntityExplode"
+    }
+   ]
+  },
+  "gen events entity_event EntityHeal": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "EntityHeal"
+    }
+   ]
+  },
+  "gen events entity_event EntityKillEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "EntityKillEntity"
+    }
+   ]
+  },
+  "gen events entity_event EntityResurrect": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "EntityResurrect"
+    }
+   ]
+  },
+  "gen events entity_event ItemMerge": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "ItemMerge"
+    }
+   ]
+  },
+  "gen events entity_event KnockbackEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "KnockbackEntity"
+    }
+   ]
+  },
+  "gen events entity_event NaturallySpawn": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "NaturallySpawn"
+    }
+   ]
+  },
+  "gen events entity_event ProjDmgEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "ProjDmgEntity"
+    }
+   ]
+  },
+  "gen events entity_event ProjKillEntity": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "ProjKillEntity"
+    }
+   ]
+  },
+  "gen events entity_event RegrowWool": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "RegrowWool"
+    }
+   ]
+  },
+  "gen events entity_event ShootBow": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "ShootBow"
+    }
+   ]
+  },
+  "gen events entity_event TakeKnockback": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "TakeKnockback"
+    }
+   ]
+  },
+  "gen events entity_event Teleport": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "Teleport"
+    }
+   ]
+  },
+  "gen events entity_event Transform": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "Transform"
+    }
+   ]
+  },
+  "gen events entity_event VehicleDamage": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "entity_event",
+     "args": {
+      "items": []
+     },
+     "action": "VehicleDamage"
+    }
+   ]
+  },
+  "gen events game_event BeaconActivated": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BeaconActivated"
+    }
+   ]
+  },
+  "gen events game_event BellRing": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BellRing"
+    }
+   ]
+  },
+  "gen events game_event BlockBurn": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockBurn"
+    }
+   ]
+  },
+  "gen events game_event BlockCook": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockCook"
+    }
+   ]
+  },
+  "gen events game_event BlockDispense": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockDispense"
+    }
+   ]
+  },
+  "gen events game_event BlockExplode": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockExplode"
+    }
+   ]
+  },
+  "gen events game_event BlockFade": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockFade"
+    }
+   ]
+  },
+  "gen events game_event BlockFertilize": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockFertilize"
+    }
+   ]
+  },
+  "gen events game_event BlockForm": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockForm"
+    }
+   ]
+  },
+  "gen events game_event BlockGrow": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockGrow"
+    }
+   ]
+  },
+  "gen events game_event BlockIgnite": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockIgnite"
+    }
+   ]
+  },
+  "gen events game_event BlockMove": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockMove"
+    }
+   ]
+  },
+  "gen events game_event BlockSpread": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "BlockSpread"
+    }
+   ]
+  },
+  "gen events game_event Brew": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "Brew"
+    }
+   ]
+  },
+  "gen events game_event CampfireStart": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "CampfireStart"
+    }
+   ]
+  },
+  "gen events game_event CauldronChange": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "CauldronChange"
+    }
+   ]
+  },
+  "gen events game_event ChunkLoad": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "ChunkLoad"
+    }
+   ]
+  },
+  "gen events game_event ChunkUnload": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "ChunkUnload"
+    }
+   ]
+  },
+  "gen events game_event CrafterCraft": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "CrafterCraft"
+    }
+   ]
+  },
+  "gen events game_event FluidLevelChange": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "FluidLevelChange"
+    }
+   ]
+  },
+  "gen events game_event FurnaceBurn": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "FurnaceBurn"
+    }
+   ]
+  },
+  "gen events game_event LagSlayRecover": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "LagSlayRecover"
+    }
+   ]
+  },
+  "gen events game_event LeavesDecay": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "LeavesDecay"
+    }
+   ]
+  },
+  "gen events game_event MoistureChange": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "MoistureChange"
+    }
+   ]
+  },
+  "gen events game_event NotePlay": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "NotePlay"
+    }
+   ]
+  },
+  "gen events game_event PistonExtend": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "PistonExtend"
+    }
+   ]
+  },
+  "gen events game_event PistonRetract": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "PistonRetract"
+    }
+   ]
+  },
+  "gen events game_event PlotShutdown": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "PlotShutdown"
+    }
+   ]
+  },
+  "gen events game_event Redstone": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "Redstone"
+    }
+   ]
+  },
+  "gen events game_event SculkBloom": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "SculkBloom"
+    }
+   ]
+  },
+  "gen events game_event SpongeAbsorb": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "SpongeAbsorb"
+    }
+   ]
+  },
+  "gen events game_event TNTPrime": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "TNTPrime"
+    }
+   ]
+  },
+  "gen events game_event VaultChangeState": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "VaultChangeState"
+    }
+   ]
+  },
+  "gen events game_event VaultDisplayItem": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "game_event",
+     "args": {
+      "items": []
+     },
+     "action": "VaultDisplayItem"
+    }
+   ]
+  }
+ }
+}

@@ -8,7 +8,9 @@ from dfpyre.util.util import warn
 
 ACTIONDUMP_PATH = os.path.join(os.path.dirname(__file__), '../data/actiondump_min.json')
 DEPRECATED_ACTIONS_PATH = os.path.join(os.path.dirname(__file__), '../data/deprecated_actions.json')
-SUBACTIONS_PATH = os.path.join(os.path.dirname(__file__), '../data/subactions.json')
+LEGACY_SUBACTIONS_PATH = os.path.join(os.path.dirname(__file__), '../data/legacy_subactions.json')
+
+CONDITION_CODEBLOCKS = ('if_player', 'if_entity', 'if_game', 'if_var')
 
 CODEBLOCK_ID_LOOKUP = {
     'PLAYER ACTION': 'player_action',
@@ -75,6 +77,7 @@ class ActionDataEntry:
     description: str | None
     is_deprecated: bool
     deprecated_note: str | None
+    sub_action_id: str | None = None  # Conditions only: the ID used for sub-actions and in this action's tag items
 
 
 @dataclass
@@ -238,6 +241,13 @@ def parse_action_data(raw_action_data: list[dict]):
 
         deprecated_actions = all_deprecated_actions.get(codeblock_type) or {}
         is_deprecated = action_name in deprecated_actions
+
+        # DF identifies conditions in sub-actions and tag items by their sub-action ID, which isn't always
+        # the action name (e.g. If Player "IsNear" is "PIsNear"). Verified against DF with CodeClient recordings.
+        sub_action_id = None
+        if codeblock_type in CONDITION_CODEBLOCKS:
+            aliases = action_data.get('aliases') or []
+            sub_action_id = action_data.get('subAction') or (aliases[0] if aliases else action_name)
         
         parsed_action_data = ActionDataEntry(
             tags=action_tags,
@@ -246,7 +256,8 @@ def parse_action_data(raw_action_data: list[dict]):
             return_values=action_return_values,
             description=action_description,
             is_deprecated=is_deprecated,
-            deprecated_note=dep_note
+            deprecated_note=dep_note,
+            sub_action_id=sub_action_id
         )
         all_action_data[codeblock_type][action_name] = parsed_action_data
     
@@ -349,8 +360,17 @@ def parse_actiondump() -> ActiondumpResult:
 ACTIONDUMP = parse_actiondump()
 ACTION_DATA = ACTIONDUMP.action_data
 
-with open(SUBACTIONS_PATH, 'r', encoding='utf-8') as f:
-    SUBACTION_LOOKUP = json.loads(f.read())
+# {sub-action ID: (condition codeblock type, condition action name)}
+SUBACTION_LOOKUP: dict[str, tuple[str, str]] = {
+    action_data.sub_action_id: (codeblock_type, action_name)
+    for codeblock_type in CONDITION_CODEBLOCKS
+    for action_name, action_data in ACTION_DATA[codeblock_type].items()
+    if not action_data.is_deprecated
+}
+
+# Sub-action IDs DF no longer recognizes, and their current replacements
+with open(LEGACY_SUBACTIONS_PATH, 'r', encoding='utf-8') as f:
+    LEGACY_SUBACTIONS: dict[str, str] = json.loads(f.read())
 
 
 def get_default_tags(codeblock_type: str|None, codeblock_action: str|None) -> dict[str, str]:

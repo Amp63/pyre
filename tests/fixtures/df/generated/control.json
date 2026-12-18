@@ -1,0 +1,499 @@
+{
+ "recorded_at": "2026-12-18T20:33:01+00:00",
+ "templates": {
+  "gen control 01": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen control 01"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": []
+     },
+     "action": "End"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "End Current Thread",
+          "action": "EndAllThreads",
+          "block": "control"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "EndAllThreads"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Owner",
+          "tag": "Permission",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "No Spaces",
+          "tag": "Text Value Merging",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Error",
+          "tag": "Highlighting",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "None",
+          "tag": "Sound",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Custom",
+          "tag": "Message Style",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PrintDebug"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Builder",
+          "tag": "Permission",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "No Spaces",
+          "tag": "Text Value Merging",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Warning",
+          "tag": "Highlighting",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Success",
+          "tag": "Sound",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Error",
+          "tag": "Message Style",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PrintDebug"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Developer or builder",
+          "tag": "Permission",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "No Spaces",
+          "tag": "Text Value Merging",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Other",
+          "tag": "Highlighting",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Error",
+          "tag": "Sound",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Warning",
+          "tag": "Message Style",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PrintDebug"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Whitelisted",
+          "tag": "Permission",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "No Spaces",
+          "tag": "Text Value Merging",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Error",
+          "tag": "Highlighting",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Warning",
+          "tag": "Sound",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Info",
+          "tag": "Message Style",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PrintDebug"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "All",
+          "tag": "Permission",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "No Spaces",
+          "tag": "Text Value Merging",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Warning",
+          "tag": "Highlighting",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "LagSlayer",
+          "tag": "Sound",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "LagSlayer",
+          "tag": "Message Style",
+          "action": "PrintDebug",
+          "block": "control"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PrintDebug"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": []
+     },
+     "action": "Return"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": []
+     },
+     "action": "Skip"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": []
+     },
+     "action": "StopRepeat"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Seconds",
+          "tag": "Time Unit",
+          "action": "Wait",
+          "block": "control"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Wait"
+    },
+    {
+     "id": "block",
+     "block": "control",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Minutes",
+          "tag": "Time Unit",
+          "action": "Wait",
+          "block": "control"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Wait"
+    }
+   ]
+  }
+ }
+}

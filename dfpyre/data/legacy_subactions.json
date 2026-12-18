@@ -1,0 +1,10 @@
+{
+    "IsRiding": " IsRiding ",
+    "SignHasTxt": " SignHasTxt ",
+    "NoItemCooldown": " NoItemCooldown ",
+    "PStandingOn": " PStandingOn ",
+    "EStandingOn": " EStandingOn ",
+    "ItemEquals": "VItemEquals",
+    "CmdEquals": "CommandEquals",
+    "TextMatches": "StringMatches"
+}

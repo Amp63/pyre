@@ -1,0 +1,8782 @@
+{
+ "recorded_at": "2026-12-18T20:29:40+00:00",
+ "templates": {
+  "gen entity_action 01": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 01"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Off hand",
+          "tag": "Equipment Slot",
+          "action": " SetEquipment ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetEquipment "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Head",
+          "tag": "Equipment Slot",
+          "action": " SetEquipment ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetEquipment "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Chest",
+          "tag": "Equipment Slot",
+          "action": " SetEquipment ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetEquipment "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Legs",
+          "tag": "Equipment Slot",
+          "action": " SetEquipment ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetEquipment "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Feet",
+          "tag": "Equipment Slot",
+          "action": " SetEquipment ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetEquipment "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Body",
+          "tag": "Equipment Slot",
+          "action": " SetEquipment ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetEquipment "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Saddle",
+          "tag": "Equipment Slot",
+          "action": " SetEquipment ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetEquipment "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Default",
+          "tag": "Name Tag Visibility",
+          "action": " SetName ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetName "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Never",
+          "tag": "Name Tag Visibility",
+          "action": " SetName ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetName "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Don't change",
+          "tag": "Name Tag Visibility",
+          "action": " SetName ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetName "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Default",
+          "tag": "Name Tag Visibility",
+          "action": " SetNameVisible ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetNameVisible "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Never",
+          "tag": "Name Tag Visibility",
+          "action": " SetNameVisible ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetNameVisible "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sleeping",
+          "tag": "Pose",
+          "action": " SetPose ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetPose "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Swimming",
+          "tag": "Pose",
+          "action": " SetPose ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetPose "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sneaking",
+          "tag": "Pose",
+          "action": " SetPose ",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SetPose "
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "AddVillagerTrade"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Arms",
+          "action": "ArmorStandParts",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Base Plate",
+          "action": "ArmorStandParts",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandParts"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Don't change",
+          "tag": "Arms",
+          "action": "ArmorStandParts",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Don't change",
+          "tag": "Base Plate",
+          "action": "ArmorStandParts",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandParts"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Body",
+          "tag": "Armor Stand Part",
+          "action": "ArmorStandPose",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandPose"
+    }
+   ]
+  },
+  "gen entity_action 02": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 02"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Left Arm",
+          "tag": "Armor Stand Part",
+          "action": "ArmorStandPose",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandPose"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right Arm",
+          "tag": "Armor Stand Part",
+          "action": "ArmorStandPose",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandPose"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Left Leg",
+          "tag": "Armor Stand Part",
+          "action": "ArmorStandPose",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandPose"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right Leg",
+          "tag": "Armor Stand Part",
+          "action": "ArmorStandPose",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandPose"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Take or swap item",
+          "tag": "Interactions",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Main hand",
+          "tag": "Equipment Slot",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandSlots"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Take item",
+          "tag": "Interactions",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Off hand",
+          "tag": "Equipment Slot",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandSlots"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Place item",
+          "tag": "Interactions",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Head",
+          "tag": "Equipment Slot",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandSlots"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "None",
+          "tag": "Interactions",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Chest",
+          "tag": "Equipment Slot",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandSlots"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Take or swap item",
+          "tag": "Interactions",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Legs",
+          "tag": "Equipment Slot",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandSlots"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Take item",
+          "tag": "Interactions",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Feet",
+          "tag": "Equipment Slot",
+          "action": "ArmorStandSlots",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "ArmorStandSlots"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "AttachFirework",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "AttachFirework"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "AttachLead",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "AttachLead"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Swing off arm",
+          "tag": "Animation Arm",
+          "action": "AttackAnimation",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "AttackAnimation"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "AttackEntity",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "AttackEntity"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "BDisplayBlock"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "BlockDisguise"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "ClearPotions"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "ClrVillagerTrades"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Attack knockback",
+          "tag": "Attribute",
+          "action": "CombatAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "CombatAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "CombatAttribute"
+    }
+   ]
+  },
+  "gen entity_action 03": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 03"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Attack knockback",
+          "tag": "Attribute",
+          "action": "CombatAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "CombatAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "CombatAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Charged",
+          "action": "CreeperCharged",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "CreeperCharged"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "Damage",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Damage"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisguiseShiftVert"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DispInterpolation"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right Rotation",
+          "tag": "Rotation Type",
+          "action": "DispRotAxisAngle",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DispRotAxisAngle"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right Rotation",
+          "tag": "Rotation Type",
+          "action": "DispRotationEuler",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DispRotationEuler"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DispTPDuration"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DispTranslation"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Vertical",
+          "tag": "Billboard Type",
+          "action": "DisplayBillboard",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplayBillboard"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Horizontal",
+          "tag": "Billboard Type",
+          "action": "DisplayBillboard",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplayBillboard"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Center",
+          "tag": "Billboard Type",
+          "action": "DisplayBillboard",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DisplayBillboard"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayBrightness"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayCullingSize"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayGlowColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayMatrix"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayScale"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayShadow"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "DisplayViewRange"
+    }
+   ]
+  },
+  "gen entity_action 04": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 04"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "EndCrystalBeam"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "Explode"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Away from location",
+          "tag": "Face Direction",
+          "action": "FaceLocation",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FaceLocation"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Safe fall distance",
+          "tag": "Attribute",
+          "action": "FallingAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "FallingAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FallingAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Fall damage multiplier",
+          "tag": "Attribute",
+          "action": "FallingAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "FallingAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FallingAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Sleeping",
+          "action": "FoxSleeping",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FoxSleeping"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "FrogEat",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FrogEat"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "GetAllEntityTags"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "GetCustomTag"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Overwrite Effect",
+          "action": "GivePotion",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ambient",
+          "tag": "Effect Particles",
+          "action": "GivePotion",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "GivePotion"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Overwrite Effect",
+          "action": "GivePotion",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "None",
+          "tag": "Effect Particles",
+          "action": "GivePotion",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "GivePotion"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "Heal"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Maximum absorption health",
+          "tag": "Attribute",
+          "action": "HealthAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "HealthAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HealthAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Armor",
+          "tag": "Attribute",
+          "action": "HealthAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "HealthAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HealthAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Armor toughness",
+          "tag": "Attribute",
+          "action": "HealthAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "HealthAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HealthAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "IDisplayItem"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "First Person Left Hand",
+          "tag": "Model Type",
+          "action": "IDisplayModelType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IDisplayModelType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "First Person Right Hand",
+          "tag": "Model Type",
+          "action": "IDisplayModelType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IDisplayModelType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Third Person Left Hand",
+          "tag": "Model Type",
+          "action": "IDisplayModelType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IDisplayModelType"
+    }
+   ]
+  },
+  "gen entity_action 05": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 05"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Third Person Right Hand",
+          "tag": "Model Type",
+          "action": "IDisplayModelType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IDisplayModelType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Head",
+          "tag": "Model Type",
+          "action": "IDisplayModelType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IDisplayModelType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "GUI",
+          "tag": "Model Type",
+          "action": "IDisplayModelType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IDisplayModelType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ground",
+          "tag": "Model Type",
+          "action": "IDisplayModelType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IDisplayModelType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Fixed",
+          "tag": "Model Type",
+          "action": "IDisplayModelType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "IDisplayModelType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "IgniteMob"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Responsive",
+          "action": "InteractResponse",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "InteractResponse"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "InteractionSize"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "Jump"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Explosion knockback resistance",
+          "tag": "Attribute",
+          "action": "KBAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "KBAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "KBAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Explosion knockback resistance",
+          "tag": "Attribute",
+          "action": "KBAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "KBAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "KBAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Add to Current Velocity",
+          "action": "LaunchFwd",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Yaw Only",
+          "tag": "Launch Axis",
+          "action": "LaunchFwd",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LaunchFwd"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "LaunchProj"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Add to Current Velocity",
+          "action": "LaunchToward",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Ignore Distance",
+          "action": "LaunchToward",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LaunchToward"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Add to Current Velocity",
+          "action": "LaunchUp",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LaunchUp"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Lock",
+          "tag": "Pitch",
+          "action": "LockDisgRotation",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Lock",
+          "tag": "Yaw",
+          "action": "LockDisgRotation",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LockDisgRotation"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Unlock",
+          "tag": "Pitch",
+          "action": "LockDisgRotation",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Unlock",
+          "tag": "Yaw",
+          "action": "LockDisgRotation",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "LockDisgRotation"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "MannequinDesc"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right Hand",
+          "tag": "Main Hand",
+          "action": "MannequinHand",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MannequinHand"
+    }
+   ]
+  },
+  "gen entity_action 06": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 06"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hidden",
+          "tag": "Hat Layer",
+          "action": "MannequinLayers",
+          "block": "entity_action"
+         }
+        },
+        "slot": 20
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hidden",
+          "tag": "Right Pants Layer",
+          "action": "MannequinLayers",
+          "block": "entity_action"
+         }
+        },
+        "slot": 21
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hidden",
+          "tag": "Left Pants Layer",
+          "action": "MannequinLayers",
+          "block": "entity_action"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hidden",
+          "tag": "Right Sleeve Layer",
+          "action": "MannequinLayers",
+          "block": "entity_action"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hidden",
+          "tag": "Left Sleeve Layer",
+          "action": "MannequinLayers",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hidden",
+          "tag": "Jacket Layer",
+          "action": "MannequinLayers",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hidden",
+          "tag": "Cape Layer",
+          "action": "MannequinLayers",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MannequinLayers"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Movable",
+          "action": "MannequinMovable",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MannequinMovable"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "MannequinSkin"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Remove Original Entity",
+          "action": "Mimic",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Mimic"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Follow range",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Zombie spawn reinforcements",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Oxygen bonus",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Burning time",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Camera distance",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Name tag distance",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Tempt range",
+          "tag": "Attribute",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MiscAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MiscAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "MobDisguise"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Brown",
+          "tag": "Mooshroom Variant",
+          "action": "MooshroomType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MooshroomType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "MoveToLoc"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Flying speed",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Jump strength",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Step height",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Movement efficiency",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Water movement efficiency",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    }
+   ]
+  },
+  "gen entity_action 07": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 07"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Air drag modifier",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Bounciness",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Base)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Friction modifier",
+          "tag": "Attribute",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Percentage (Relative)",
+          "tag": "Value Type",
+          "action": "MovementAttribute",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementAttribute"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "OxidizeTicksLeft"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "PlayerDisguise"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "ProjectileItem"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "Ram",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Ram"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "RemVillagerTrade"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "Remove"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "RemoveCustomTag"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "RemovePotion"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "RestockTrades"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "RideEntity",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "RideEntity"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Crit particles",
+          "tag": "Animation Type",
+          "action": "SendAnimation",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SendAnimation"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enchanted hit particles",
+          "tag": "Animation Type",
+          "action": "SendAnimation",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SendAnimation"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sentient",
+          "tag": "AI",
+          "action": "SetAI",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAI"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Insentient",
+          "tag": "AI",
+          "action": "SetAI",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAI"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetAbsorption"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Age Lock",
+          "action": "SetAge",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAge"
+    }
+   ]
+  },
+  "gen entity_action 08": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 08"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Age Lock",
+          "action": "SetAge",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAge"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Dancing",
+          "action": "SetAllayDancing",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAllayDancing"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Angry",
+          "action": "SetAngry",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAngry"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetArmor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Arms Raised",
+          "action": "SetArmsRaised",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetArmsRaised"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Critical",
+          "action": "SetArrowCritical",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetArrowCritical"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetArrowDamage"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetArrowHitSound"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Has NoClip",
+          "action": "SetArrowNoClip",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetArrowNoClip"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetArrowPierce"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Brown",
+          "tag": "Axolotl Color",
+          "action": "SetAxolotlColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAxolotlColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Yellow",
+          "tag": "Axolotl Color",
+          "action": "SetAxolotlColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAxolotlColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cyan",
+          "tag": "Axolotl Color",
+          "action": "SetAxolotlColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAxolotlColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blue",
+          "tag": "Axolotl Color",
+          "action": "SetAxolotlColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetAxolotlColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Baby",
+          "action": "SetBaby",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetBaby"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Has Nectar",
+          "action": "SetBeeNectar",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetBeeNectar"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Has Stinger",
+          "action": "SetBeeStinger",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetBeeStinger"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "SetBulletTarget",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetBulletTarget"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Carrying Chest",
+          "action": "SetCarryingChest",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCarryingChest"
+    }
+   ]
+  },
+  "gen entity_action 09": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 09"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Resting",
+          "action": "SetCatResting",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatResting"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Tuxedo",
+          "tag": "Skin Type",
+          "action": "SetCatType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Red",
+          "tag": "Skin Type",
+          "action": "SetCatType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Siamese",
+          "tag": "Skin Type",
+          "action": "SetCatType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "British Shorthair",
+          "tag": "Skin Type",
+          "action": "SetCatType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Calico",
+          "tag": "Skin Type",
+          "action": "SetCatType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Persian",
+          "tag": "Skin Type",
+          "action": "SetCatType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ragdoll",
+          "tag": "Skin Type",
+          "action": "SetCatType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "White",
+          "tag": "Skin Type",
+          "action": "SetCatType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Jellie",
+          "tag": "Skin Type",
+          "action": "SetCatType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Black",
+          "tag": "Skin Type",
+          "action": "SetCatType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCatType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Celebrate",
+          "action": "SetCelebrating",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCelebrating"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetCloudRadius"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Collision",
+          "action": "SetCollidable",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetCollidable"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetCreeperFuse"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetCreeperPower"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetCustomTag"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Has Death Drops",
+          "action": "SetDeathDrops",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDeathDrops"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dig Down",
+          "tag": "Digging Type",
+          "action": "SetDigging",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDigging"
+    }
+   ]
+  },
+  "gen entity_action 10": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 10"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hovering",
+          "tag": "Phase",
+          "action": "SetDragonPhase",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDragonPhase"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Breath attack",
+          "tag": "Phase",
+          "action": "SetDragonPhase",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDragonPhase"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dying",
+          "tag": "Phase",
+          "action": "SetDragonPhase",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDragonPhase"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Orange",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Magenta",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Light blue",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Yellow",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Lime",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pink",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gray",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Light gray",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cyan",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Purple",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blue",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Brown",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Green",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Red",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Black",
+          "tag": "Dye",
+          "action": "SetDyeColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetDyeColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetEndermanBlock"
+    }
+   ]
+  },
+  "gen entity_action 11": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 11"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetFallDistance"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetFireTicks"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetFireworkTicks"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Orange",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Orange",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sunstreak",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Magenta",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Magenta",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Snooper",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Light blue",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Light blue",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dasher",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Yellow",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Yellow",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Brinely",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Lime",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Lime",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Spotty",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pink",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pink",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Flopper",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gray",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gray",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Stripey",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Light gray",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Light gray",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Glitter",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cyan",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cyan",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blockfish",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Purple",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Purple",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Betty",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blue",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blue",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Clayfish",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Brown",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Brown",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Don't change",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Green",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Green",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sunstreak",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Red",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Red",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Snooper",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Black",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Black",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dasher",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Don't change",
+          "tag": "Pattern Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Don't change",
+          "tag": "Body Color",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Brinely",
+          "tag": "Pattern",
+          "action": "SetFishPattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFishPattern"
+    }
+   ]
+  },
+  "gen entity_action 12": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 12"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetFishingTime"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Leaping",
+          "action": "SetFoxLeaping",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFoxLeaping"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Snow",
+          "tag": "Fox Type",
+          "action": "SetFoxType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFoxType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Ticking Locked",
+          "action": "SetFreezeTicks",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFreezeTicks"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Normal",
+          "tag": "Friction Type",
+          "action": "SetFriction",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFriction"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Warm",
+          "tag": "Frog Type",
+          "action": "SetFrogType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFrogType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cold",
+          "tag": "Frog Type",
+          "action": "SetFrogType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetFrogType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Gliding",
+          "action": "SetGliding",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetGliding"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetGlowSquidDark"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Glowing",
+          "action": "SetGlowing",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetGlowing"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Show",
+          "tag": "Left Horn",
+          "action": "SetGoatHorns",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Show",
+          "tag": "Right Horn",
+          "action": "SetGoatHorns",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetGoatHorns"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hide",
+          "tag": "Left Horn",
+          "action": "SetGoatHorns",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hide",
+          "tag": "Right Horn",
+          "action": "SetGoatHorns",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetGoatHorns"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Screams",
+          "action": "SetGoatScreaming",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetGoatScreaming"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Gravity",
+          "action": "SetGravity",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetGravity"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetHealth"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetHorseJump"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "White",
+          "tag": "Horse Color",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "No markings",
+          "tag": "Horse Markings",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetHorsePattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Buckskin",
+          "tag": "Horse Color",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Paint",
+          "tag": "Horse Markings",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetHorsePattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Bay",
+          "tag": "Horse Color",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Snowflake appaloosa",
+          "tag": "Horse Markings",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetHorsePattern"
+    }
+   ]
+  },
+  "gen entity_action 13": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 13"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Black",
+          "tag": "Horse Color",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sooty",
+          "tag": "Horse Markings",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetHorsePattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dapple gray",
+          "tag": "Horse Color",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Don't change",
+          "tag": "Horse Markings",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetHorsePattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark bay",
+          "tag": "Horse Color",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "No markings",
+          "tag": "Horse Markings",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetHorsePattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Don't change",
+          "tag": "Horse Color",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Paint",
+          "tag": "Horse Markings",
+          "action": "SetHorsePattern",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetHorsePattern"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Invisible",
+          "action": "SetInvisible",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetInvisible"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetInvulTicks"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Invulnerable",
+          "action": "SetInvulnerable",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetInvulnerable"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetItem"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Creamy",
+          "tag": "Llama Color",
+          "action": "SetLlamaColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetLlamaColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "White",
+          "tag": "Llama Color",
+          "action": "SetLlamaColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetLlamaColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gray",
+          "tag": "Llama Color",
+          "action": "SetLlamaColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetLlamaColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Marker",
+          "action": "SetMarker",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetMarker"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Heal Mob to Max Health",
+          "action": "SetMaxHealth",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetMaxHealth"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetMinecartBlock"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Is Sitting",
+          "action": "SetMobSitting",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetMobSitting"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark blue",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark green",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark aqua",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark red",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    }
+   ]
+  },
+  "gen entity_action 14": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 14"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark purple",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gold",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gray",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Dark gray",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blue",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Green",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Aqua",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Red",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Light purple",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Yellow",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "White",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "None",
+          "tag": "Name Color",
+          "action": "SetNameColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetNameColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Exposed",
+          "tag": "Oxidization",
+          "action": "SetOxidization",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetOxidization"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Weathered",
+          "tag": "Oxidization",
+          "action": "SetOxidization",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetOxidization"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Oxidized",
+          "tag": "Oxidization",
+          "action": "SetOxidization",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetOxidization"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Main gene",
+          "tag": "Set Gene",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Lazy",
+          "tag": "Gene Type",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPandaGene"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hidden gene",
+          "tag": "Set Gene",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Weak",
+          "tag": "Gene Type",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPandaGene"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Main gene",
+          "tag": "Set Gene",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Worried",
+          "tag": "Gene Type",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPandaGene"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hidden gene",
+          "tag": "Set Gene",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Playful",
+          "tag": "Gene Type",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPandaGene"
+    }
+   ]
+  },
+  "gen entity_action 15": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 15"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Main gene",
+          "tag": "Set Gene",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Normal",
+          "tag": "Gene Type",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPandaGene"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Hidden gene",
+          "tag": "Set Gene",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Brown",
+          "tag": "Gene Type",
+          "action": "SetPandaGene",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPandaGene"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "On Its Back",
+          "action": "SetPandaOnBack",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPandaOnBack"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Stop Rolling",
+          "tag": "Roll Type",
+          "action": "SetPandaRolling",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPandaRolling"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetPandaSadTicks"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Blue",
+          "tag": "Parrot Color",
+          "action": "SetParrotColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetParrotColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Green",
+          "tag": "Parrot Color",
+          "action": "SetParrotColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetParrotColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cyan",
+          "tag": "Parrot Color",
+          "action": "SetParrotColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetParrotColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gray",
+          "tag": "Parrot Color",
+          "action": "SetParrotColor",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetParrotColor"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Persistent",
+          "action": "SetPersistent",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetPersistent"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetPickupDelay"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Unemployed",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Butcher",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cartographer",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cleric",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Farmer",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Fisherman",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Fletcher",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Leatherworker",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    }
+   ]
+  },
+  "gen entity_action 16": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 16"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Librarian",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Mason",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Nitwit",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Shepherd",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Toolsmith",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Retain Trades",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Weaponsmith",
+          "tag": "Profession",
+          "action": "SetProfession",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProfession"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "SetProjSource",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetProjSource"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "White",
+          "tag": "Skin Type",
+          "action": "SetRabbitType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetRabbitType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Black",
+          "tag": "Skin Type",
+          "action": "SetRabbitType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetRabbitType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Black and White",
+          "tag": "Skin Type",
+          "action": "SetRabbitType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetRabbitType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Gold",
+          "tag": "Skin Type",
+          "action": "SetRabbitType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetRabbitType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Salt and Pepper",
+          "tag": "Skin Type",
+          "action": "SetRabbitType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetRabbitType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Killer",
+          "tag": "Skin Type",
+          "action": "SetRabbitType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetRabbitType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Rearing",
+          "action": "SetRearing",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetRearing"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Riptiding",
+          "action": "SetRiptiding",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetRiptiding"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetRotation"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Saddle",
+          "action": "SetSaddle",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetSaddle"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Small",
+          "tag": "Salmon Type",
+          "action": "SetSalmonType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetSalmonType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Large",
+          "tag": "Salmon Type",
+          "action": "SetSalmonType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetSalmonType"
+    }
+   ]
+  },
+  "gen entity_action 17": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 17"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Is Silent",
+          "action": "SetShulkerPeek",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetShulkerPeek"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Silenced",
+          "action": "SetSilenced",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetSilenced"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetSize"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "SetTarget",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetTarget"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cold",
+          "tag": "Temperature Type",
+          "action": "SetTemperature",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetTemperature"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Warm",
+          "tag": "Temperature Type",
+          "action": "SetTemperature",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetTemperature"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetTradeUses"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Add to Current Velocity",
+          "action": "SetVelocity",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVelocity"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Charging",
+          "action": "SetVexCharging",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVexCharging"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Jungle",
+          "tag": "Biome",
+          "action": "SetVillagerBiome",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVillagerBiome"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Plains",
+          "tag": "Biome",
+          "action": "SetVillagerBiome",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVillagerBiome"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Savanna",
+          "tag": "Biome",
+          "action": "SetVillagerBiome",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVillagerBiome"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Snow",
+          "tag": "Biome",
+          "action": "SetVillagerBiome",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVillagerBiome"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Swamp",
+          "tag": "Biome",
+          "action": "SetVillagerBiome",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVillagerBiome"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Taiga",
+          "tag": "Biome",
+          "action": "SetVillagerBiome",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVillagerBiome"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetVillagerExp"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetVillagerTrade"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "On Fire",
+          "action": "SetVisualFire",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetVisualFire"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "SetWardenAnger",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWardenAnger"
+    }
+   ]
+  },
+  "gen entity_action 18": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 18"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Waxed",
+          "action": "SetWaxed",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWaxed"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SetWitherInvul"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Big",
+          "tag": "Wolf Sound Type",
+          "action": "SetWolfSoundType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfSoundType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Classic",
+          "tag": "Wolf Sound Type",
+          "action": "SetWolfSoundType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfSoundType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Cute",
+          "tag": "Wolf Sound Type",
+          "action": "SetWolfSoundType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfSoundType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Grumpy",
+          "tag": "Wolf Sound Type",
+          "action": "SetWolfSoundType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfSoundType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Puglin",
+          "tag": "Wolf Sound Type",
+          "action": "SetWolfSoundType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfSoundType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sad",
+          "tag": "Wolf Sound Type",
+          "action": "SetWolfSoundType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfSoundType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Black",
+          "tag": "Wolf Type",
+          "action": "SetWolfType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Chestnut",
+          "tag": "Wolf Type",
+          "action": "SetWolfType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pale",
+          "tag": "Wolf Type",
+          "action": "SetWolfType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Rusty",
+          "tag": "Wolf Type",
+          "action": "SetWolfType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Snowy",
+          "tag": "Wolf Type",
+          "action": "SetWolfType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Spotted",
+          "tag": "Wolf Type",
+          "action": "SetWolfType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Striped",
+          "tag": "Wolf Type",
+          "action": "SetWolfType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Woods",
+          "tag": "Wolf Type",
+          "action": "SetWolfType",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SetWolfType"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "Shear"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "ShearSheep"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "SheepEat"
+    }
+   ]
+  },
+  "gen entity_action 19": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen entity_action 19"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Feeling Happy",
+          "tag": "Behavior",
+          "action": "SnifferState",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SnifferState"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Scenting",
+          "tag": "Behavior",
+          "action": "SnifferState",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SnifferState"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sniffing",
+          "tag": "Behavior",
+          "action": "SnifferState",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SnifferState"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Searching",
+          "tag": "Behavior",
+          "action": "SnifferState",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SnifferState"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Digging",
+          "tag": "Behavior",
+          "action": "SnifferState",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SnifferState"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Pumpkin",
+          "action": "SnowmanPumpkin",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "SnowmanPumpkin"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "TDispBackground"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Left",
+          "tag": "Text Alignment",
+          "action": "TDisplayAlign",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "TDisplayAlign"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right",
+          "tag": "Text Alignment",
+          "action": "TDisplayAlign",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "TDisplayAlign"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "TDisplayLineWidth"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "TDisplayOpacity"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "See-through",
+          "action": "TDisplaySeeThru",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "TDisplaySeeThru"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Text Shadow",
+          "action": "TDisplayShadow",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "TDisplayShadow"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Inherit Styles",
+          "action": "TDisplayText",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Add spaces",
+          "tag": "Text Value Merging",
+          "action": "TDisplayText",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "TDisplayText"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "Tame"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Keep Current Rotation",
+          "action": "Teleport",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "Teleport"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "Undisguise"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Off Hand",
+          "tag": "Hand",
+          "action": "UseItem",
+          "block": "entity_action"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Disable",
+          "tag": "Use Item",
+          "action": "UseItem",
+          "block": "entity_action"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "UseItem"
+    },
+    {
+     "id": "block",
+     "block": "entity_action",
+     "args": {
+      "items": []
+     },
+     "action": "VillagerHeadAnim"
+    }
+   ]
+  }
+ }
+}

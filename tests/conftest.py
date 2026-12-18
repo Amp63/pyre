@@ -10,6 +10,10 @@ def pytest_addoption(parser):
         '--record-df', action='store_true', default=False,
         help='Place the DF corpus in game with CodeClient (swap mode, on a test plot), scan it, and save what DF stores to tests/fixtures/df/.'
     )
+    parser.addoption(
+        '--df-corpus', default='manual',
+        help='What --record-df places: comma-separated manual, generated, all, or generated group names (see tests/test_df_recordings.py).'
+    )
 
 
 def pytest_configure(config):

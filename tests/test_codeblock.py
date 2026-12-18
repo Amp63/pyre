@@ -142,6 +142,40 @@ def test_subaction_tags_come_from_the_conditional():
     assert if_player_tags and set(tag_options(block)) == if_player_tags
 
 
+@pytest.mark.parametrize('block_type,action,expected_tag_action', [
+    ('if_player', 'HasRoomForItem', 'PHasRoomForItem'),
+    ('if_entity', 'IsNear', 'EIsNear'),
+    ('if_var', 'ItemEquals', 'VItemEquals'),
+    ('if_var', 'StringMatches', 'StringMatches'),
+])
+def test_condition_tag_items_use_sub_action_id(block_type, action, expected_tag_action):
+    # Matches what DF stores (verified with CodeClient recordings)
+    block = CodeBlock.new_conditional(block_type, action, (), {}, False).build()
+    tag_items = [a['item']['data'] for a in block['args']['items'] if a['item']['id'] == 'bl_tag']
+    assert tag_items
+    assert all(t['action'] == expected_tag_action and t['block'] == block_type for t in tag_items)
+
+
+def test_non_condition_tag_items_use_action_name():
+    # Aliases on other blocks are legacy names, which DF doesn't use in tag items
+    block = CodeBlock.new_action('set_var', 'ReplaceString', (), {}).build()  # Alias: "ReplaceText"
+    tag_items = [a['item']['data'] for a in block['args']['items'] if a['item']['id'] == 'bl_tag']
+    assert tag_items and all(t['action'] == 'ReplaceString' for t in tag_items)
+
+
+@pytest.mark.parametrize('legacy,current', [('IsRiding', ' IsRiding '), ('ItemEquals', 'VItemEquals'), ('TextMatches', 'StringMatches')])
+def test_legacy_sub_action_is_replaced(legacy, current, capsys):
+    block = SelectObject.FilterCondition(sub_action=legacy).build()
+    assert block['subAction'] == current
+    assert f'Sub-action "{legacy}" is outdated, using "{current}" instead.' in capsys.readouterr().out
+
+
+def test_repeat_do_while_sub_action():
+    template = PlayerEvent.Join([Repeat.DoWhile('$i x', 5, sub_action='<', inverted=True, codeblocks=[Control.Wait()])])
+    block = template.codeblocks[1].build()
+    assert (block['action'], block['subAction'], block['attribute']) == ('DoWhile', '<', 'NOT')
+
+
 @pytest.mark.parametrize('select_action,sub_action,tag_block', [
     ('FilterCondition', 'PIsNear', 'if_player'),
     ('EntitiesCond', 'EIsNear', 'if_entity'),

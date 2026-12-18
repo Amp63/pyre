@@ -3,7 +3,7 @@ from enum import Enum
 from difflib import get_close_matches
 from dfpyre.util.util import warn, flatten
 from dfpyre.core.items import convert_literals
-from dfpyre.core.actiondump import ACTION_DATA, ActionTag, SUBACTION_LOOKUP
+from dfpyre.core.actiondump import ACTION_DATA, ActionTag, SUBACTION_LOOKUP, LEGACY_SUBACTIONS
 
 
 VARIABLE_TYPES = {'txt', 'comp', 'num', 'item', 'loc', 'var', 'snd', 'part', 'pot', 'g_val', 'vec', 'pn_el', 'bl_tag'}
@@ -92,17 +92,17 @@ def _reformat_codeblock_tags(tags: list[ActionTag], codeblock_type: str, codeblo
     return reformatted_tags
 
 
-def _get_codeblock_tags(codeblock_type: str, codeblock_name: str, applied_tags: dict[str, str], tag_action_name: str|None=None) -> list[dict]:
+def _get_codeblock_tags(codeblock_type: str, codeblock_name: str, applied_tags: dict[str, str]) -> list[dict]:
     """
     Get tags for the specified codeblock type and name.
-
-    `tag_action_name` overrides the action name written into the tag items (sub-action blocks use the sub-action key).
     """
     action_data = ACTION_DATA[codeblock_type][codeblock_name]
     if action_data.is_deprecated:
         warn(f'Action "{codeblock_name}" is deprecated: {action_data.deprecated_note}')
     tags = action_data.tags
-    return _reformat_codeblock_tags(tags, codeblock_type, tag_action_name or codeblock_name, applied_tags)
+    # Conditions are identified by their sub-action ID in tag items (e.g. If Player "IsNear" -> "PIsNear")
+    tag_action_name = action_data.sub_action_id or codeblock_name
+    return _reformat_codeblock_tags(tags, codeblock_type, tag_action_name, applied_tags)
 
 
 class CodeBlock:
@@ -140,6 +140,11 @@ class CodeBlock:
     @classmethod
     def new_subaction_block(cls, codeblock_type: str, action_name: str, args: tuple, tags: dict[str, str], sub_action: str|None, inverted: bool) -> "CodeBlock":
         data = {'id': 'block', 'block': codeblock_type, 'action': action_name}
+        if sub_action in LEGACY_SUBACTIONS:
+            # DF no longer recognizes these IDs, and won't place a template that contains one
+            replacement = LEGACY_SUBACTIONS[sub_action]
+            warn(f'Sub-action "{sub_action}" is outdated, using "{replacement}" instead.')
+            sub_action = replacement
         if sub_action is not None:
             data['subAction'] = sub_action
             if inverted:
@@ -200,9 +205,8 @@ class CodeBlock:
                 subaction = self.data.get('subAction')
                 if subaction is not None:
                     if subaction in SUBACTION_LOOKUP:
-                        # DF writes the sub-action key (e.g. 'PIsNear'), not the condition's action name ('IsNear'), into tag items
                         subaction_block_type, subaction_action = SUBACTION_LOOKUP[subaction]
-                        tags = _get_codeblock_tags(subaction_block_type, subaction_action, self.tags, subaction)
+                        tags = _get_codeblock_tags(subaction_block_type, subaction_action, self.tags)
                     else:
                         tags = []
                 else:

@@ -1,0 +1,1096 @@
+{
+ "recorded_at": "2026-12-18T20:33:36+00:00",
+ "templates": {
+  "gen if_game 01": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_game 01"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Equals",
+          "tag": "Check Mode",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "1",
+          "tag": "Sign Line",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SignHasTxt "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Equals",
+          "tag": "Check Mode",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "2",
+          "tag": "Sign Line",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SignHasTxt "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Equals",
+          "tag": "Check Mode",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "3",
+          "tag": "Sign Line",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SignHasTxt "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Equals",
+          "tag": "Check Mode",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "4",
+          "tag": "Sign Line",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": " SignHasTxt "
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "AttackIsCrit"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "BlockEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Indirect power",
+          "tag": "Redstone Power Mode",
+          "action": "BlockPowered",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "BlockPowered"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Case",
+          "action": "CmdArgEquals",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "CmdArgEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Case",
+          "action": "CommandEquals",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Check beginning",
+          "tag": "Check Mode",
+          "action": "CommandEquals",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "CommandEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_game 02": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_game 02"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "ContainerHas"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "ContainerHasAll"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "DialogInputTrue"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "EventBlockEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "EventCancelled"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "EventChunkNew"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Exactly equals",
+          "tag": "Comparison Mode",
+          "action": "EventItemEquals",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "EventItemEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Material only",
+          "tag": "Comparison Mode",
+          "action": "EventItemEquals",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "EventItemEquals"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Any Entity",
+          "tag": "Check Mode",
+          "action": "HasEntitiesName",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasEntitiesName"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_game 03": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_game 03"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Any Entity",
+          "tag": "Check Mode",
+          "action": "HasEntitiesUUID",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasEntitiesUUID"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "HasPlayer"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Room for All Items",
+          "tag": "Check Mode",
+          "action": "HasRoomForItem",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "HasRoomForItem"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "InBlock"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "IsChunkLoaded"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": []
+     },
+     "action": "IsSigningBook"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Backward (S)",
+          "tag": "Movement Key",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Just released",
+          "tag": "Action",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementKey"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Left (A)",
+          "tag": "Movement Key",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Just released",
+          "tag": "Action",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementKey"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right (D)",
+          "tag": "Movement Key",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Just released",
+          "tag": "Action",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementKey"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  },
+  "gen if_game 04": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen if_game 04"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Jump (Space)",
+          "tag": "Movement Key",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Just released",
+          "tag": "Action",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementKey"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sneak (Left Shift)",
+          "tag": "Movement Key",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Just released",
+          "tag": "Action",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementKey"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    },
+    {
+     "id": "block",
+     "block": "if_game",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Sprint (Left Control)",
+          "tag": "Movement Key",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Just released",
+          "tag": "Action",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "MovementKey"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "norm"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "norm"
+    }
+   ]
+  }
+ }
+}

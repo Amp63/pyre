@@ -6,4 +6,4 @@ def {method_name}(*args: ArgValue, tags: dict[str, str]={{}}, sub_action: SUBACT
     :param bool inverted: Whether the sub-action condition should be inverted.
     :param list[CodeBlock] codeblocks: The list of codeblocks inside the brackets.
     """
-    return add_brackets(CodeBlock.new_subaction_block('repeat', 'While', args, tags, sub_action, inverted), codeblocks, 'repeat')
+    return add_brackets(CodeBlock.new_subaction_block('repeat', '{action_name}', args, tags, sub_action, inverted), codeblocks, 'repeat')

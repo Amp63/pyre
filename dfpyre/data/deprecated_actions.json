@@ -102,6 +102,7 @@
         "PFX Line": []
     },
     "set_var": {
+        "CountValues": [],
         "ParseX": ["GetCoord"],
         "ParseY": ["GetCoord"],
         "ParseZ": ["GetCoord"],

@@ -1,0 +1,2476 @@
+{
+ "recorded_at": "2026-12-18T20:44:47+00:00",
+ "templates": {
+  "gen subactions 01": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen subactions 01"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": " EStandingOn "
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Block",
+          "tag": "Location Handling",
+          "action": " InRange ",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": " InRange "
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": " IsRiding ",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": " IsRiding "
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": " NoItemCooldown "
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": " PStandingOn "
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Equals",
+          "tag": "Check Mode",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "1",
+          "tag": "Sign Line",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": " SignHasTxt "
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "!="
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "<"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "<="
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "="
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": ">"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": ">="
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "AttackIsCrit"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "BlockIsSolid"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Indirect power",
+          "tag": "Redstone Power Mode",
+          "action": "BlockPowered",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "BlockPowered"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "CanFly"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Case",
+          "action": "CmdArgEquals",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "CmdArgEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Case",
+          "action": "CommandEquals",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Check beginning",
+          "tag": "Check Mode",
+          "action": "CommandEquals",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "CommandEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "ContainerHas"
+    }
+   ]
+  },
+  "gen subactions 02": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen subactions 02"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "ContainerHasAll"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Ignore Case",
+          "action": "Contains",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "Contains"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "CursorItem"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "DialogInputTrue"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "DictHasKey"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has All Keys",
+          "tag": "Check Mode",
+          "action": "DictHasKeys",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "DictHasKeys"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "DictValueEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Amplifier",
+          "tag": "Check Properties",
+          "action": "EHasPotion",
+          "block": "if_entity"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has all effects",
+          "tag": "Check Mode",
+          "action": "EHasPotion",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "EHasPotion"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Circle",
+          "tag": "Shape",
+          "action": "EHitboxIsNear",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "EHitboxIsNear"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "EIsGrounded"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Circle",
+          "tag": "Shape",
+          "action": "EIsNear",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "EIsNear"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "EIsRiding",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "EIsRiding"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": "ENameEquals",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "ENameEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Ignore Case",
+          "action": "EndsWith",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "EndsWith"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "EventBlockEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "EventCancelled"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "EventChunkNew"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Exactly equals",
+          "tag": "Comparison Mode",
+          "action": "EventItemEquals",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "EventItemEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "Exists"
+    }
+   ]
+  },
+  "gen subactions 03": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen subactions 03"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "GBlockEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "HasCustomTag"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Any Entity",
+          "tag": "Check Mode",
+          "action": "HasEntitiesName",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "HasEntitiesName"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Any Entity",
+          "tag": "Check Mode",
+          "action": "HasEntitiesUUID",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "HasEntitiesUUID"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has All Items",
+          "tag": "Check Mode",
+          "action": "HasItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "HasItem"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Owner",
+          "tag": "Permission",
+          "action": "HasPermission",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "HasPermission"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "HasPlayer"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Amplifier",
+          "tag": "Check Properties",
+          "action": "HasPotion",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has all effects",
+          "tag": "Check Mode",
+          "action": "HasPotion",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "HasPotion"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Room for All Items",
+          "tag": "Check Mode",
+          "action": "HasRoomForItem",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "HasRoomForItem"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "HasSlotItem"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "InBlock"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "InWorldBorder"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Plot Menu",
+          "tag": "Inventory Type",
+          "action": "InvOpen",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "InvOpen"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsBlocking"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsChunkLoaded"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsCritical"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Character Drag Filter",
+          "action": "IsFiltered",
+          "block": "if_var"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Character Spacing Filter",
+          "action": "IsFiltered",
+          "block": "if_var"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Caps Filter",
+          "action": "IsFiltered",
+          "block": "if_var"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Swear Filter",
+          "action": "IsFiltered",
+          "block": "if_var"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Link Filter",
+          "action": "IsFiltered",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "IsFiltered"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsFlying"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsGliding"
+    }
+   ]
+  },
+  "gen subactions 04": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen subactions 04"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsGrounded"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Main hand",
+          "tag": "Hand Slot",
+          "action": "IsHolding",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "IsHolding"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Creative",
+          "tag": "Game Mode",
+          "action": "IsInGameMode",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "IsInGameMode"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsItem"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Detect fluids",
+          "tag": "Fluid Mode",
+          "action": "IsLookingAt",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "IsLookingAt"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsMob"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Exposed",
+          "tag": "Oxidization State",
+          "action": "IsOxidized",
+          "block": "if_entity"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "IsOxidized"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsProj"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsSheared"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsSigningBook"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsSneaking"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsSprinting"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsSwimming"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsTooltipVisible"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsType"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsUsingItem"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsVehicle"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "IsWaxed"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "ItemHasEnchant"
+    }
+   ]
+  },
+  "gen subactions 05": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen subactions 05"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "ItemHasTag"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "ItemIsBlock"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "ItemIsUnbreakable"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has All Values",
+          "tag": "Check Mode",
+          "action": "ListContains",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "ListContains"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "ListSizeEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "ListValueEq"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Circle",
+          "tag": "Shape",
+          "action": "LocIsNear",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "LocIsNear"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Right Hand",
+          "tag": "Main Hand",
+          "action": "MainHandEquals",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "MainHandEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "MenuSlotEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Backward (S)",
+          "tag": "Movement Key",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Just released",
+          "tag": "Action",
+          "action": "MovementKey",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "MovementKey"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "OwnsProduct"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Entire inventory",
+          "tag": "Checked Slots",
+          "action": "PHasRoomForItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Has Room for All Items",
+          "tag": "Check Mode",
+          "action": "PHasRoomForItem",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "PHasRoomForItem"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Circle",
+          "tag": "Shape",
+          "action": "PHitboxIsNear",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "PHitboxIsNear"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Circle",
+          "tag": "Shape",
+          "action": "PIsNear",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "PIsNear"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Is Wearing All",
+          "tag": "Check Mode",
+          "action": "PIsWearing",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "PIsWearing"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Forward (W)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 20
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Backward (S)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 21
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Left (A)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 22
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Right (D)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 23
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Jump (Space)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Sneak (Left Shift)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Pressed",
+          "tag": "Sprint (Left Control)",
+          "action": "PMovementKey",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "PMovementKey"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "PNameEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "SlotEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Ignore Case",
+          "action": "StartsWith",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "StartsWith"
+    }
+   ]
+  },
+  "gen subactions 06": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen subactions 06"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "True",
+          "tag": "Ignore Case",
+          "action": "StringMatches",
+          "block": "if_var"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Enable",
+          "tag": "Regular Expressions",
+          "action": "StringMatches",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "StringMatches"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "UsingPack"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Ignore stack size",
+          "tag": "Comparison Mode",
+          "action": "VItemEquals",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "VItemEquals"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "ValueIsEmpty"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": "VarExists"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "String",
+          "tag": "Variable Type",
+          "action": "VarIsType",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": "VarIsType"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": " IsRiding ",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayersCond",
+     "subAction": " IsRiding ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Block",
+          "tag": "Location Handling",
+          "action": " InRange ",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayersCond",
+     "subAction": " InRange ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Equals",
+          "tag": "Check Mode",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "1",
+          "tag": "Sign Line",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "PlayersCond",
+     "subAction": " SignHasTxt ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "EntitiesCond",
+     "subAction": " EStandingOn ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Block",
+          "tag": "Location Handling",
+          "action": " InRange ",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "EntitiesCond",
+     "subAction": " InRange ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Equals",
+          "tag": "Check Mode",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "1",
+          "tag": "Sign Line",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "EntitiesCond",
+     "subAction": " SignHasTxt ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": " IsRiding ",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": " IsRiding ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": []
+     },
+     "action": "FilterCondition",
+     "subAction": " EStandingOn ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Block",
+          "tag": "Location Handling",
+          "action": " InRange ",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": " InRange ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "block",
+     "block": "select_obj",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Equals",
+          "tag": "Check Mode",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "1",
+          "tag": "Sign Line",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "FilterCondition",
+     "subAction": " SignHasTxt ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": " IsRiding ",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "While",
+     "subAction": " IsRiding ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    }
+   ]
+  },
+  "gen subactions 07": {
+   "blocks": [
+    {
+     "id": "block",
+     "block": "func",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Is Hidden",
+          "action": "dynamic",
+          "block": "func"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "data": "gen subactions 07"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": []
+     },
+     "action": "While",
+     "subAction": " EStandingOn ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Block",
+          "tag": "Location Handling",
+          "action": " InRange ",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "While",
+     "subAction": " InRange ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Equals",
+          "tag": "Check Mode",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "1",
+          "tag": "Sign Line",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "While",
+     "subAction": " SignHasTxt ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "False",
+          "tag": "Ignore Formatting",
+          "action": " IsRiding ",
+          "block": "if_player"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DoWhile",
+     "subAction": " IsRiding ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": []
+     },
+     "action": "DoWhile",
+     "subAction": " EStandingOn ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Block",
+          "tag": "Location Handling",
+          "action": " InRange ",
+          "block": "if_var"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DoWhile",
+     "subAction": " InRange ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    },
+    {
+     "id": "block",
+     "block": "repeat",
+     "args": {
+      "items": [
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Equals",
+          "tag": "Check Mode",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 24
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "Back",
+          "tag": "Sign Side",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 25
+       },
+       {
+        "item": {
+         "version": 0,
+         "id": "bl_tag",
+         "data": {
+          "option": "1",
+          "tag": "Sign Line",
+          "action": " SignHasTxt ",
+          "block": "if_game"
+         }
+        },
+        "slot": 26
+       }
+      ]
+     },
+     "action": "DoWhile",
+     "subAction": " SignHasTxt ",
+     "attribute": "NOT"
+    },
+    {
+     "id": "bracket",
+     "direct": "open",
+     "type": "repeat"
+    },
+    {
+     "id": "bracket",
+     "direct": "close",
+     "type": "repeat"
+    }
+   ]
+  }
+ }
+}
