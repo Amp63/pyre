@@ -48,7 +48,10 @@ PARTICLE_PARAM_LOOKUP = {
     'time': 'duration',
     'opacity': 'opacity',
     'roll': 'roll',
-    'material': 'material'
+    'material': 'material',
+    'power': 'power',
+    'waterBlocks': 'water_blocks',
+    'burstImpulse': 'burst_impulse'
 }
 
 # Argument types each code item can fill (variables, game values, etc. can fill any argument)
@@ -78,6 +81,7 @@ class GeneratorFlags:
 
 
 def item_to_string(class_name: str, i: Item, slot_argument: str):
+    i = Item.from_tag(i.nbt.copy())  # Copy so the template's own item keeps its DF_NBT
     i.nbt.pop('DF_NBT')
     stripped_id = i.get_id().replace('minecraft:', '')
     if set(i.nbt.keys()) == {'id', 'count'}:
@@ -86,7 +90,7 @@ def item_to_string(class_name: str, i: Item, slot_argument: str):
         return f"{class_name}('{stripped_id}', {i.get_count()}{slot_argument})"
     
     snbt_string = i.get_snbt().replace('\\"', '\\\\"')
-    return f'{class_name}.from_snbt("""{snbt_string}""")'
+    return f'{class_name}.from_snbt("""{snbt_string}"""{slot_argument})'
 
 
 def escape(s: str) -> str:
@@ -120,6 +124,8 @@ def particle_to_string(class_name: str, particle_item: Particle, slot_argument: 
     for key, value in sub_data.items():
         param_name = PARTICLE_PARAM_LOOKUP.get(key)
         if param_name is not None:
+            if isinstance(value, str):
+                value = str_literal(value)
             argument_list.append(f'{param_name}={value}')
         elif key == 'x':  # Motion is stored as separate x, y, and z keys
             motion_tuple = (sub_data['x'], sub_data['y'], sub_data['z'])
@@ -316,11 +322,15 @@ def has_generated_method(codeblock: CodeBlock) -> bool:
     return get_method_name_and_aliases(codeblock.type, codeblock.action_name) is not None
 
 
+def tags_to_string(tags: dict[str, str]) -> str:
+    return '{' + ', '.join(f'{str_literal(t)}: {str_literal(o)}' for t, o in tags.items()) + '}'
+
+
 def raw_codeblock_to_string(flags: GeneratorFlags, codeblock: CodeBlock, changed_tags: dict[str, str]) -> str:
     """Creates a `CodeBlock` constructor call for codeblocks that don't have a generated method."""
     arg_strings = [argument_item_to_string(flags, i) for i in codeblock.args]
     args_tuple = '(' + ', '.join(arg_strings) + ',)' if arg_strings else '()'
-    tags_dict = '{' + ', '.join(f'{str_literal(t)}: {str_literal(o)}' for t, o in changed_tags.items()) + '}'
+    tags_dict = tags_to_string(changed_tags)
     block_type = str_literal(codeblock.type)
     action_name = str_literal(codeblock.action_name)
     inverted = codeblock.data.get('attribute') == 'NOT'
@@ -443,11 +453,17 @@ def generate_script(codeblocks: list[CodeBlock], flags: GeneratorFlags) -> str:
             else:
                 default_tags = get_default_tags(codeblock.data.get('block'), codeblock.action_name)
 
+            # Overridden methods (e.g. Repeat.While) take a tags dict instead of a keyword for each tag
+            uses_tags_dict = codeblock.action_name in TEMPLATE_OVERRIDES.get(codeblock.type, {})
             for tag, option in codeblock.tags.items():
                 if default_tags.get(tag) != option:
                     changed_tags[tag] = option
-                    tag_param_name = to_valid_identifier(tag.lower())
-                    function_args.append(f"{tag_param_name}='{option}'")
+                    if not uses_tags_dict:
+                        tag_param_name = to_valid_identifier(tag.lower())
+                        function_args.append(f"{tag_param_name}='{option}'")
+            
+            if uses_tags_dict and changed_tags:
+                function_args.append(f'tags={tags_to_string(changed_tags)}')
         
         # Use the CodeBlock class directly for actions without a generated method
         if use_raw_codeblock:

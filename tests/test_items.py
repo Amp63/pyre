@@ -211,7 +211,6 @@ def test_every_named_particle_method_accepts_slot():
         assert particle.format(0)['slot'] == 4, entry.name
 
 
-@pytest.mark.xfail(strict=True, raises=TypeError, reason="_parse_color_value calls color.replace('#', 0) with an int")
 @pytest.mark.parametrize('color', ['#ff0000', 'ff0000'])
 def test_particle_hex_color(color):
     assert Particle('dust', color=color).particle_data['data']['rgb'] == 0xFF0000
@@ -223,9 +222,16 @@ def test_explicit_slot_overrides_position():
     assert String('x', slot=5).format(0)['slot'] == 5
 
 
-@pytest.mark.xfail(strict=True, reason='`self.slot or slot` treats an explicit slot=0 as unset')
 def test_explicit_slot_zero_is_respected():
     assert String('x', slot=0).format(3)['slot'] == 0
+
+
+def test_item_from_snbt_slot():
+    snbt = Item('stone').get_snbt()
+    assert Item.from_snbt(snbt).slot is None
+    item = Item.from_snbt(snbt, slot=7)
+    assert isinstance(item, Item) and item.slot == 7
+    assert item.format(0)['slot'] == 7
 
 
 # --- item_from_dict ---

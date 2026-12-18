@@ -7,7 +7,7 @@ import re
 from num2words import num2words
 from dfpyre.core.actiondump import ACTIONDUMP, ActionArgument, ActionTag, TagOption
 from dfpyre.util.util import flatten, to_valid_identifier_noparen
-from dfpyre.gen.gen_data import INDENT
+from dfpyre.gen.gen_data import INDENT, write_generated_code
 from dfpyre.gen.action_gen_data import (
     CODEBLOCK_LOOKUP, PARAM_NAME_REPLACEMENTS, PARAM_TYPE_LOOKUP, TEMPLATE_OVERRIDES, OUTPUT_PATH, IMPORTS, CLASS_ALIASES,
     get_method_name_and_aliases
@@ -115,11 +115,13 @@ def parse_parameters(action_arguments: list[tuple[ActionArgument, ...]]) -> list
         param_types_list = list(flatten(PARAM_TYPE_LOOKUP[arg.type] for arg in arg_union))
         if is_optional:
             param_types_list.append('None')
-            prev_optional_exists = True
         elif prev_optional_exists:
             # If a previous optional param exists, all subsequent params must be
             # optional as well, so we set `has_none` to True to add `=None` to future params.
             has_none = True
+        
+        if is_optional or has_none:
+            prev_optional_exists = True
         
         param_types_dedup = list(dict.fromkeys(param_types_list))
         param_types = ' | '.join(param_types_dedup)
@@ -285,9 +287,7 @@ def generate_actions():
             alias_def = f'{alias} = {class_name}'
             generated_lines.append(alias_def)
 
-    
-    with open(OUTPUT_PATH, 'w', encoding='utf-8') as f:
-        f.write('\n'.join(generated_lines) + '\n')
+    write_generated_code(OUTPUT_PATH, '\n'.join(generated_lines) + '\n')
         
 
 if __name__ == '__main__':

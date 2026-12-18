@@ -4,8 +4,7 @@ from dfpyre.core.codeblock import CodeBlock, CONDITIONAL_CODEBLOCKS, TEMPLATE_ST
 from dfpyre.core.items import Variable, Parameter, ParameterType
 
 
-BRACKET_CODEBLOCKS = CONDITIONAL_CODEBLOCKS
-BRACKET_CODEBLOCKS.add('repeat')
+BRACKET_CODEBLOCKS = CONDITIONAL_CODEBLOCKS | {'repeat'}
 
 
 @dataclass

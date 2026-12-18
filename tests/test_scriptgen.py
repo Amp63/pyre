@@ -49,7 +49,6 @@ def test_existing_template_roundtrip():
     assert normalize(decode(run_script(script))) == normalize(decode(TEMPLATE_CODE))
 
 
-@pytest.mark.xfail(strict=True, reason="item_to_string pops DF_NBT from the template's own Item objects")
 def test_generate_script_does_not_mutate_template():
     from test_basic import TEMPLATE_CODE
     t = DFTemplate.from_code(TEMPLATE_CODE)
@@ -105,6 +104,16 @@ def test_flag_indent_size():
 def test_flag_preserve_slots():
     assert 'slot=0' in _script(preserve_slots=True, literal_shorthand=False)
     assert 'slot=' not in _script()
+
+
+def test_preserve_slots_for_item_with_nbt():
+    named_item = Item('stone', slot=5)
+    named_item.set_name('hello')
+    t = PlayerEvent.Join([PlayerAction.GiveItems(Item('dirt', slot=0), named_item)])
+    script = DFTemplate.from_code(t.build()).generate_script(preserve_slots=True)
+    assert '.from_snbt(' in script and 'slot=5' in script
+    original, regenerated = roundtrip(t, preserve_slots=True)
+    assert regenerated == original
 
 
 def test_assigned_variable_name_is_valid_identifier():
@@ -333,18 +342,24 @@ def test_deprecated_conditional_nesting():
 
 # --- Known bugs ---
 
-@pytest.mark.xfail(strict=True, reason='PARTICLE_PARAM_LOOKUP has no entries for power, waterBlocks or burstImpulse, so they are dropped')
 @pytest.mark.parametrize('particle', [
-    lambda: Particle('dragon_breath', power=2.0),
-    lambda: Particle('geyser', water_blocks=3),
-], ids=['power', 'water_blocks'])
+    lambda: Particle.DragonBreath(power=2.0),
+    lambda: Particle.Geyser(water_blocks=3),
+    lambda: Particle.GeyserBase(water_blocks=3, burst_impulse=2.5),
+    lambda: Particle.Block(material='stone'),
+], ids=['power', 'water_blocks', 'burst_impulse', 'material'])
 def test_particle_extra_fields_roundtrip(particle):
     original, regenerated = roundtrip(PlayerEvent.Join([PlayerAction.Particle(particle(), Location())]))
     assert regenerated == original
 
 
-@pytest.mark.xfail(strict=True, raises=TypeError, reason='Methods that take *args (Repeat.While, SelectObject.*Cond) expect tags=, but scriptgen writes tags as keyword arguments')
-def test_subaction_method_with_changed_tag_roundtrip():
-    template = PlayerEvent.Join([SelectObject.PlayersCond(Item('stone'), sub_action='HasItem', tags={'Check Mode': 'Has All Items'})])
-    original, regenerated = roundtrip(template)
+@pytest.mark.parametrize('codeblock', [
+    lambda: SelectObject.PlayersCond(Item('stone'), sub_action='HasItem', tags={'Check Mode': 'Has All Items'}),
+    lambda: SelectObject.EntitiesCond(sub_action='EIsNear', tags={'Shape': 'Cube'}),
+    lambda: SelectObject.FilterCondition(sub_action='PIsNear', tags={'Shape': 'Cube'}),
+    lambda: Repeat.While('$i x', 'abc', sub_action='StartsWith', tags={'Ignore Case': 'True'}, codeblocks=[Control.Wait()]),
+], ids=['PlayersCond', 'EntitiesCond', 'FilterCondition', 'RepeatWhile'])
+def test_subaction_method_with_changed_tag_roundtrip(codeblock):
+    original, regenerated = roundtrip(PlayerEvent.Join([codeblock()]))
     assert regenerated == original
+    assert 'tags={' in DFTemplate.from_code(PlayerEvent.Join([codeblock()]).build()).generate_script()

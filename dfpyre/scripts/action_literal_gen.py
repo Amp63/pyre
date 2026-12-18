@@ -5,6 +5,7 @@ This allows action names to be autocompleted if the user's IDE supports it.
 
 from datetime import datetime, timezone
 from dfpyre.core.actiondump import ACTIONDUMP, SUBACTION_LOOKUP
+from dfpyre.gen.gen_data import write_generated_code
 
 
 OUTPUT_PATH = 'dfpyre/gen/action_literals.py'
@@ -46,8 +47,7 @@ def generate_action_literals():
         f'SUBACTION = Literal{list(SUBACTION_LOOKUP.keys())}'
     ]
     
-    with open(OUTPUT_PATH, 'w') as f:
-        f.write('\n'.join(generated_lines) + '\n')
+    write_generated_code(OUTPUT_PATH, '\n'.join(generated_lines) + '\n')
 
 
 if __name__ == '__main__':

@@ -48,7 +48,6 @@ def test_to_valid_identifier(s, expected):
     assert result.isidentifier()
 
 
-@pytest.mark.xfail(strict=True, raises=IndexError, reason='to_valid_identifier indexes s[0] before checking for an empty string')
 @pytest.mark.parametrize('s', ['!!!', '___', '()'])
 def test_to_valid_identifier_all_invalid_chars(s):
     assert to_valid_identifier(s) == '_'
@@ -83,3 +82,13 @@ def test_ampersand_detection():
 def test_ampersand_to_minimessage():
     assert ampersand_to_minimessage('&aGreen') == '<green>Green'
     assert ampersand_to_minimessage('&lBold') == '<bold>Bold'
+
+
+def test_write_generated_code_refuses_invalid_code(tmp_path):
+    from dfpyre.gen.gen_data import write_generated_code
+    path = str(tmp_path / 'generated.py')
+    write_generated_code(path, 'x = 1\n')
+    with pytest.raises(SyntaxError, match=r'was not written.*line 2: def f\(a=1, b\):'):
+        write_generated_code(path, 'x = 1\ndef f(a=1, b):\n    pass\n')
+    with open(path) as f:
+        assert f.read() == 'x = 1\n'

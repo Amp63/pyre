@@ -5,7 +5,7 @@ Generates the `Particle` code item class.
 import re
 from datetime import datetime, timezone
 from dfpyre.core.actiondump import ACTIONDUMP, ParticleEntry
-from dfpyre.gen.gen_data import INDENT
+from dfpyre.gen.gen_data import INDENT, write_generated_code
 from dfpyre.gen.particle_gen_data import FIELD_PARAMETER_LOOKUP, CLASS_NAME, PARTICLE_CLASS_DEF, PARTICLE_METHOD_TEMPLATE
 
 
@@ -58,8 +58,7 @@ def generate_particle_class():
         method_lines = generate_particle_method(par_entry)
         generated_chunks.append(method_lines)
 
-    with open(OUTPUT_PATH, 'w') as f:
-        f.write('\n'.join(generated_chunks))
+    write_generated_code(OUTPUT_PATH, '\n'.join(generated_chunks))
 
 
 if __name__ == '__main__':

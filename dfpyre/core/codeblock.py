@@ -50,12 +50,13 @@ def _check_applied_tags(tags: list[ActionTag], applied_tags: dict[str, str], cod
     tags_lookup = {t.name: t for t in tags}
 
     for name, option in applied_tags.items():
-        option_strings = [o.name for o in tags_lookup[name].options]
-
         if name not in tags_lookup:
             tag_names_joined = '\n'.join(map(lambda s: '    - '+s, tags_lookup.keys()))
             warn(f'Tag "{name}" does not exist for action "{codeblock_name}". Available tags:\n{tag_names_joined}')
-        elif option not in option_strings:
+            continue
+
+        option_strings = [o.name for o in tags_lookup[name].options]
+        if option not in option_strings:
             options_joined = '\n'.join(map(lambda s: '    - '+s, option_strings))
             warn(f'Tag "{name}" does not have the option "{option}". Available tag options:\n{options_joined}')
         else:
@@ -191,17 +192,18 @@ class CodeBlock:
         if self.type not in {'bracket', 'else'}:
             if self.action_name not in ACTION_DATA[self.type]:
                 _warn_unrecognized_name(self.type, self.action_name)
-            
-            # Get tags
-            subaction = self.data.get('subAction')
-            if subaction is not None:
-                if subaction in SUBACTION_LOOKUP:
-                    subaction_block_type, subaction_action = SUBACTION_LOOKUP[subaction]
-                    tags = _get_codeblock_tags(subaction_block_type, subaction_action, self.tags)
-                else:
-                    tags = {}
+                tags = []
             else:
-                tags = _get_codeblock_tags(self.type, self.action_name, self.tags)
+                # Get tags
+                subaction = self.data.get('subAction')
+                if subaction is not None:
+                    if subaction in SUBACTION_LOOKUP:
+                        subaction_block_type, subaction_action = SUBACTION_LOOKUP[subaction]
+                        tags = _get_codeblock_tags(subaction_block_type, subaction_action, self.tags)
+                    else:
+                        tags = []
+                else:
+                    tags = _get_codeblock_tags(self.type, self.action_name, self.tags)
             
             for i, tag_data in enumerate(tags):
                 already_applied_tag_data = already_applied_tags.get(tag_data['item']['data']['tag'])

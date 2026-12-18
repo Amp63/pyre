@@ -65,7 +65,6 @@ def test_invalid_tag_option_warns_and_uses_default(capsys):
     assert 'does not have the option "Bogus"' in capsys.readouterr().out
 
 
-@pytest.mark.xfail(strict=True, raises=KeyError, reason='_check_applied_tags looks up tags_lookup[name] before checking that the name exists')
 def test_unknown_tag_name_warns(capsys):
     CodeBlock.new_action('player_action', 'SendMessage', ('x',), {'Not A Tag': 'x'}).build()
     assert 'does not exist' in capsys.readouterr().out
@@ -85,10 +84,12 @@ def test_args_are_trimmed_to_fit_tags_in_27_slots():
     assert len(tag_options(block)) == tag_count
 
 
-@pytest.mark.xfail(strict=True, raises=KeyError, reason='build() warns about the unknown action, then raises KeyError while looking up its tags')
 def test_unrecognized_action_warns_with_suggestion(capsys):
-    CodeBlock.new_action('player_action', 'SendMesage', ('x',), {}).build()
+    block = CodeBlock.new_action('player_action', 'SendMesage', ('x',), {}).build()
     assert 'Did you mean "SendMessage"' in capsys.readouterr().out
+    assert block['action'] == 'SendMesage'
+    assert [a['item']['data'] for a in arg_items(block)] == [{'name': 'x'}]
+    assert tag_options(block) == {}
 
 
 def test_unrecognized_name_suggestion_message(capsys):
@@ -159,7 +160,6 @@ def test_get_length(factory, expected):
     assert factory().get_length() == expected
 
 
-@pytest.mark.xfail(strict=True, reason="dfpyre.tool.slice adds 'repeat' to the shared CONDITIONAL_CODEBLOCKS set at import time")
 def test_conditional_set_not_mutated():
     assert CONDITIONAL_CODEBLOCKS == {'if_player', 'if_var', 'if_game', 'if_entity'}
 

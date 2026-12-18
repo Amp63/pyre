@@ -70,8 +70,8 @@ class DFTemplate:
         codeblocks: list[CodeBlock] = []
         for block_dict in template_dict['blocks']:
             block_tags = get_default_tags(block_dict.get('block'), block_dict.get('action'))
+            block_args = []
             if 'args' in block_dict:
-                block_args = []
                 for item_dict in block_dict['args']['items']:
                     if item_dict['item'].get('id') == 'bl_tag':
                         tag_data = item_dict['item']['data']
@@ -133,9 +133,10 @@ class DFTemplate:
             '&7https://github.com/Amp63/pyre'
         ])
         
+        template_data = {'author': self.author, 'name': name, 'version': 1, 'code': template_code}
         custom_data_tag = CompoundTag({
             'PublicBukkitValues': CompoundTag({
-                'hypercube:codetemplatedata': StringTag(f'{{"author":"{self.author}","name":"{name}","version": 1,"code":"{template_code}"}}'),
+                'hypercube:codetemplatedata': StringTag(json.dumps(template_data, separators=(',', ':'))),
                 'hypercube:pyre_creation_timestamp': DoubleTag(now.timestamp())
             })
         })

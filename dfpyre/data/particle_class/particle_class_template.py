@@ -14,7 +14,7 @@ def _parse_color_value(color: tuple[int, int, int] | str):
         r, g, b = color
         hex_str = f'{r:02x}{g:02x}{b:02x}'
     else:
-        hex_str = color.replace('#', 0).strip()
+        hex_str = color.strip().removeprefix('#')
             
     return int(hex_str, base=16)
 
@@ -117,7 +117,7 @@ class Particle(CodeItem):
     
     def format(self, slot: int|None):
         formatted_dict = {"item": {"version": self.version, "id": self.type, "data": self.particle_data}}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
 
     def __repr__(self) -> str:

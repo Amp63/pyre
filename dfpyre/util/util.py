@@ -77,11 +77,11 @@ def to_valid_identifier(s: str):
     
     s = s.strip("_")
 
-    if s[0].isdigit():
-        s = "_" + s
-    
     if not s:
         return "_"
+    
+    if s[0].isdigit():
+        s = "_" + s
     
     if keyword.iskeyword(s):
         s += "_"

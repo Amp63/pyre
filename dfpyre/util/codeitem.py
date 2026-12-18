@@ -9,6 +9,12 @@ class CodeItem(ABC):
     def __init__(self, slot: int|None):
         self.slot = slot
 
+    def _get_slot(self, slot: int|None) -> int|None:
+        """
+        Returns this item's explicit slot if it has one, otherwise `slot`.
+        """
+        return slot if self.slot is None else self.slot
+
     @abstractmethod
     def format(self, slot: int|None) -> dict[str, dict[str, Any]]:
         """

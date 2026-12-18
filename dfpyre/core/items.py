@@ -69,7 +69,7 @@ class String(CodeItem):
     
     def format(self, slot: int|None):
         formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"name": self.value}}}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
     
     def __repr__(self) -> str:
@@ -94,7 +94,7 @@ class Text(CodeItem):
     
     def format(self, slot: int|None):
       formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"name": self.value}}}
-      add_slot(formatted_dict, self.slot or slot)
+      add_slot(formatted_dict, self._get_slot(slot))
       return formatted_dict
 
     def __repr__(self) -> str:
@@ -114,7 +114,7 @@ class Number(CodeItem):
     
     def format(self, slot: int|None):
         formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"name": str(self.value)}}}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
 
     def __repr__(self) -> str:
@@ -135,11 +135,23 @@ class Item(CodeItem, NbtItem):
 
     def format(self, slot: int|None):
         formatted_dict = {"item": {"id": self.type, "data": {"item": self.get_snbt()}}}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
 
     def __repr__(self) -> str:
         return f'{self.__class__.__name__}({self.get_id()}, {self.get_count()})'
+    
+    @classmethod
+    def from_snbt(cls, snbt: str, slot: int | None=None) -> "Item":
+        """
+        Create a new item from an SNBT string.
+
+        :param str snbt: The SNBT string to create the item from.
+        :param int | None slot: The chest slot to place this item in.
+        """
+        item = super().from_snbt(snbt)
+        item.slot = slot
+        return item
     
     def set_tag(self, tag_name: str, tag_value: str|int|float|String|Number):
         """
@@ -265,7 +277,7 @@ class Location(CodeItem):
                 }
             }
         }}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
 
     def __repr__(self) -> str:
@@ -291,7 +303,7 @@ class Variable(CodeItem):
 
     def format(self, slot: int|None):
         formatted_dict = {"item": {"version": self.version, "id": self.type,"data": {"name": self.name, "scope": self.scope}}}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
 
     def __repr__(self) -> str:
@@ -327,7 +339,7 @@ class Sound(CodeItem):
 
     def format(self, slot: int|None):
         formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"mappingVersion": 0, "sound": self.sound_id, "pitch": self.pitch, "vol": self.vol}}}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
 
     def __repr__(self) -> str:
@@ -363,7 +375,7 @@ class Potion(CodeItem):
     
     def format(self, slot: int|None):
         formatted_dict = {"item": {"version": self.version, "id": self.type,"data": {"mappingVersion": 0, "pot": self.potion_id, "dur": self.dur, "amp": self.amp}}}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
 
     def __repr__(self) -> str:
@@ -390,7 +402,7 @@ class GameValue(CodeItem):
     
     def format(self, slot: int|None):
         formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"type": self.name, "target": self.target}}}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
 
     def __repr__(self) -> str:
@@ -412,7 +424,7 @@ class Vector(CodeItem):
     
     def format(self, slot: int|None):
         formatted_dict = {"item": {"version": self.version, "id": self.type, "data": {"x": self.x, "y": self.y, "z": self.z}}}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
 
     def __repr__(self) -> str:
@@ -468,7 +480,7 @@ class Parameter(CodeItem):
                 "optional": self.optional,
             }}
         }
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
 
         if self.description:
             formatted_dict['item']['data']['description'] = self.description
@@ -502,7 +514,7 @@ class _Tag(CodeItem):
     
     def format(self, slot: int|None):
         formatted_dict = {"item": {"version": self.version, "id": self.type, "data": self.tag_data}}
-        add_slot(formatted_dict, self.slot or slot)
+        add_slot(formatted_dict, self._get_slot(slot))
         return formatted_dict
 
     def __repr__(self) -> str:
@@ -515,9 +527,7 @@ def item_from_dict(item_dict: dict, preserve_item_slots: bool):
     item_slot = item_dict['slot'] if preserve_item_slots else None
 
     if item_id == 'item':
-        item = Item.from_snbt(item_data['item'])
-        item.slot = item_slot
-        return item
+        return Item.from_snbt(item_data['item'], item_slot)
     
     elif item_id == 'txt':
         return String(item_data['name'], item_slot)

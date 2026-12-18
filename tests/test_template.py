@@ -107,7 +107,6 @@ def test_from_code_ignores_hints():
     assert t.codeblocks[0].args == []
 
 
-@pytest.mark.xfail(strict=True, reason='from_code reuses the previous block_args when a block has no "args" key')
 def test_from_code_block_without_args_key():
     blocks = {'blocks': [
         {'id': 'block', 'block': 'event', 'action': 'Join', 'args': {'items': []}},
@@ -216,7 +215,6 @@ def test_template_item_contains_code():
     assert decode(data['code']) == decode(t)
 
 
-@pytest.mark.xfail(strict=True, raises=json.JSONDecodeError, reason='codetemplatedata is built with an f-string, so quotes in the name/author produce invalid JSON')
 @pytest.mark.parametrize('name', ['say "hi"', 'back\\slash'])
 def test_template_item_escapes_name(name):
     assert _template_data(Function(name))['name'] == name
