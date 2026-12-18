@@ -8,7 +8,7 @@ import json
 import datetime
 import platform
 from rapidnbt import CompoundTag, StringTag, DoubleTag
-from dfpyre.util.util import df_encode, df_decode, flatten, deprecated
+from dfpyre.util.util import df_encode, df_decode, flatten, deprecated, warn, PyreException
 from dfpyre.core.items import *
 from dfpyre.core.codeblock import CodeBlock, Target, TARGETS, DEFAULT_TARGET, CONDITIONAL_CODEBLOCKS, TEMPLATE_STARTERS, EVENT_CODEBLOCKS
 from dfpyre.core.actiondump import get_default_tags
@@ -157,7 +157,7 @@ class DFTemplate:
             if index == -1:
                 self.codeblocks.extend(insert_codeblocks)
             else:
-                self.codeblocks[index:index+len(insert_codeblocks)] = insert_codeblocks
+                self.codeblocks[index:index] = insert_codeblocks
         elif isinstance(insert_codeblocks, CodeBlock):
             if index == -1:
                 index = len(self.codeblocks)

@@ -164,9 +164,9 @@ class Item(CodeItem, NbtItem):
             custom_data_tag = CompoundTag()
             pbv_tag = CompoundTag()
         
+        pbv_tag[f'hypercube:{tag_name}'] = tag
         custom_data_tag['PublicBukkitValues'] = pbv_tag
         
-        pbv_tag[f'hypercube:{tag_name}'] = tag
         self.set_component('minecraft:custom_data', custom_data_tag)
     
     def get_tag(self, tag_name: str) -> str|float|None:
@@ -188,11 +188,11 @@ class Item(CodeItem, NbtItem):
         df_tag_value = pbv_tag[f'hypercube:{tag_name}']
         if df_tag_value.is_null():
             return None
-        
-        if isinstance(df_tag_value, DoubleTag):
-            return float(df_tag_value)
-        if isinstance(df_tag_value, StringTag):
-            return str(df_tag_value)
+
+        if df_tag_value.is_number_float():
+            return df_tag_value.get_double()
+        if df_tag_value.is_string():
+            return df_tag_value.get_string()
     
     def remove_tag(self, tag_name: str):
         """
@@ -203,7 +203,7 @@ class Item(CodeItem, NbtItem):
         """
         custom_data_tag = self.get_component('minecraft:custom_data')
         pbv_tag = custom_data_tag['PublicBukkitValues']
-        del pbv_tag[f'hypercube:{tag_name}']
+        pbv_tag.as_tag().pop(f'hypercube:{tag_name}')
 
         return True
     
@@ -367,7 +367,7 @@ class Potion(CodeItem):
         return formatted_dict
 
     def __repr__(self) -> str:
-        return f'{self.__class__.__name__}(effect: {self.name}, duration: {self.dur}, amplifier: {self.amp})'
+        return f'{self.__class__.__name__}(effect: {self.potion_id}, duration: {self.dur}, amplifier: {self.amp})'
 
 Pot = Potion  # Potion alias
 

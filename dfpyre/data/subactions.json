@@ -1,11 +1,11 @@
 {
     "PHasRoomForItem": ["if_player", "HasRoomForItem"],
-    "NoItemCooldown": ["if_player", "NoItemCooldown"],
+    "NoItemCooldown": ["if_player", " NoItemCooldown "],
     "IsUsingItem": ["if_player", "IsUsingItem"],
     "HasItem": ["if_player", "HasItem"],
     "PIsWearing": ["if_player", "IsWearing"],
     "PIsNear": ["if_player", "IsNear"],
-    "IsRiding": ["if_player", "IsRiding"],
+    "IsRiding": ["if_player", " IsRiding "],
     "CmdEquals": ["if_player", "CmdEquals"],
     "CursorItem": ["if_player", "CursorItem"],
     "SlotEquals": ["if_player", "SlotEquals"],
@@ -47,9 +47,12 @@
     "EHitboxIsNear": ["if_entity", "IsHitboxNear"],
     "EIsNear": ["if_entity", "IsNear"],
     "EHasPotion": ["if_entity", "HasPotion"],
-    "EIsRiding": ["if_entity", "IsRiding"],
+    "EIsRiding": ["if_entity", " IsRiding "],
     "ENameEquals": ["if_entity", "NameEquals"],
     "EStandingOn": ["if_entity", " StandingOn "],
+    "IsOxidized": ["if_entity", "IsOxidized"],
+    "IsCritical": ["if_entity", "IsCritical"],
+    "IsWaxed": ["if_entity", "IsWaxed"],
 
     "<=": ["if_var", "<="],
     "ItemHasEnchant": ["if_var", "ItemHasEnchant"],
@@ -80,8 +83,9 @@
     "EndsWith": ["if_var", "EndsWith"],
     ">=": ["if_var", ">="],
     "DictHasKey": ["if_var", "DictHasKey"],
+    "IsTooltipVisible": ["if_var", "IsTooltipVisible"],
 
-    "SignHasTxt": ["if_game", "SignHasTxt"],
+    "SignHasTxt": ["if_game", " SignHasTxt "],
     "HasRoomForItem": ["if_game", "HasRoomForItem"],
     "EventBlockEquals": ["if_game", "EventBlockEquals"],
     "CommandEquals": ["if_game", "CommandEquals"],
@@ -98,5 +102,9 @@
     "ContainerHasAll": ["if_game", "ContainerHasAll"],
     "CmdArgEquals": ["if_game", "CmdArgEquals"],
     "EventCancelled": ["if_game", "EventCancelled"],
-    "IsChunkLoaded": ["if_game", "IsChunkLoaded"]
+    "IsChunkLoaded": ["if_game", "IsChunkLoaded"],
+    "IsSigningBook": ["if_game", "IsSigningBook"],
+    "HasEntitiesName": ["if_game", "HasEntitiesName"],
+    "DialogInputTrue": ["if_game", "DialogInputTrue"],
+    "HasEntitiesUUID": ["if_game", "HasEntitiesUUID"]
 }

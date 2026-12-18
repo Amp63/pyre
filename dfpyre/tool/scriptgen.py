@@ -2,9 +2,10 @@ import dataclasses
 import re
 from dfpyre.util.util import is_number, to_valid_identifier, strip_minecraft_prefix, PyreException
 from dfpyre.core.items import *
-from dfpyre.core.actiondump import get_default_tags, ACTIONDUMP
-from dfpyre.core.codeblock import CodeBlock, CONDITIONAL_CODEBLOCKS, TARGET_CODEBLOCKS, EVENT_CODEBLOCKS
-from dfpyre.gen.action_gen_data import get_method_name_and_aliases
+from dfpyre.core.items import VAR_SHORTHAND_REGEX
+from dfpyre.core.actiondump import get_default_tags, ACTIONDUMP, ACTION_DATA, SUBACTION_LOOKUP, ActionArgument
+from dfpyre.core.codeblock import CodeBlock, TARGET_CODEBLOCKS, EVENT_CODEBLOCKS
+from dfpyre.gen.action_gen_data import get_method_name_and_aliases, TEMPLATE_OVERRIDES
 
 
 IMPORT_STATEMENT = 'from dfpyre import *'
@@ -50,6 +51,20 @@ PARTICLE_PARAM_LOOKUP = {
     'material': 'material'
 }
 
+# Argument types each code item can fill (variables, game values, etc. can fill any argument)
+ITEM_ARGUMENT_TYPES = {
+    String: {'TEXT', 'COMPONENT', 'BLOCK_TAG'},
+    Text: {'TEXT', 'COMPONENT'},
+    Number: {'NUMBER', 'BYTE'},
+    Location: {'LOCATION'},
+    Vector: {'VECTOR'},
+    Sound: {'SOUND'},
+    Particle: {'PARTICLE'},
+    Potion: {'POTION'},
+    Item: {'ITEM', 'BLOCK', 'PROJECTILE', 'VEHICLE', 'SPAWN_EGG', 'ENTITY_TYPE'}
+}
+ANY_ARGUMENT_TYPES = {'ANY_TYPE', 'LIST', 'DICT'}
+
 
 @dataclasses.dataclass
 class GeneratorFlags:
@@ -75,7 +90,7 @@ def item_to_string(class_name: str, i: Item, slot_argument: str):
 
 
 def escape(s: str) -> str:
-    return s.replace('\n', '\\n').replace("\'", "\\'")
+    return s.replace('\\', '\\\\').replace('\n', '\\n').replace("\'", "\\'")
 
 
 def str_literal(s: str) -> str:
@@ -106,7 +121,7 @@ def particle_to_string(class_name: str, particle_item: Particle, slot_argument: 
         param_name = PARTICLE_PARAM_LOOKUP.get(key)
         if param_name is not None:
             argument_list.append(f'{param_name}={value}')
-        elif key == 'motion':
+        elif key == 'x':  # Motion is stored as separate x, y, and z keys
             motion_tuple = (sub_data['x'], sub_data['y'], sub_data['z'])
             argument_list.append(f'motion={motion_tuple}')
         elif key == 'rgb':
@@ -150,7 +165,8 @@ def argument_item_to_string(flags: GeneratorFlags, arg_item: CodeItem) -> str:
     
     if isinstance(arg_item, String):
         literal = str_literal(arg_item.value)
-        if not has_slot and flags.literal_shorthand:
+        looks_like_var = re.match(VAR_SHORTHAND_REGEX, arg_item.value) is not None  # Would be converted to a variable
+        if not has_slot and flags.literal_shorthand and not looks_like_var:
             return literal
         return f"{class_name}({literal}{slot_argument})"
     
@@ -203,6 +219,125 @@ def argument_item_to_string(flags: GeneratorFlags, arg_item: CodeItem) -> str:
         return f'{class_name}({arg_item.x}, {arg_item.y}, {arg_item.z}{slot_argument})'      
 
 
+def item_fits_argument(arg_item: CodeItem, arg_union: tuple[ActionArgument, ...]) -> bool:
+    """Returns True if `arg_item` can be used for any of the argument types in `arg_union`."""
+    arg_types = {a.type for a in arg_union}
+    if arg_types & ANY_ARGUMENT_TYPES:
+        return True
+
+    item_types = ITEM_ARGUMENT_TYPES.get(arg_item.__class__)
+    if item_types is None:
+        return True  # Variables, game values, etc.
+    return bool(item_types & arg_types)
+
+
+def group_argument_items(codeblock: CodeBlock) -> list[CodeItem | list[CodeItem] | None] | None:
+    """
+    Splits a codeblock's argument items into the parameters of its generated action method.
+    Plural parameters get a list of items, and skipped optional parameters get None.
+    Items always stay in their original order, so the built codeblock is identical
+    no matter how they are grouped.
+
+    Returns None if the method does not have individual parameters.
+    """
+    if codeblock.action_name in (TEMPLATE_OVERRIDES.get(codeblock.type) or {}):
+        return None  # Method takes *args
+
+    action_data = ACTION_DATA.get(codeblock.type, {}).get(codeblock.action_name)
+    if action_data is None or not action_data.arguments:
+        return None
+
+    arguments = action_data.arguments
+    arg_items = codeblock.args
+    groups: list[CodeItem | list[CodeItem] | None] = []
+    index = 0
+    for param_index, arg_union in enumerate(arguments):
+        if index >= len(arg_items):
+            break
+
+        later_arguments = arguments[param_index+1:]
+        arg_item = arg_items[index]
+
+        # Skip this parameter if it's optional and the item belongs in a later one
+        if arg_union[0].optional and not item_fits_argument(arg_item, arg_union):
+            if any(item_fits_argument(arg_item, u) for u in later_arguments):
+                groups.append(None)
+                continue
+
+        if arg_union[0].plural:
+            # Take matching items, but leave enough for the remaining required parameters
+            required_after = sum(1 for u in later_arguments if not u[0].optional)
+            plural_group = [arg_item]
+            index += 1
+            while index < len(arg_items) and len(arg_items) - index > required_after and item_fits_argument(arg_items[index], arg_union):
+                plural_group.append(arg_items[index])
+                index += 1
+            groups.append(plural_group)
+        else:
+            groups.append(arg_item)
+            index += 1
+
+    # Put any leftover items into the last parameter
+    if index < len(arg_items):
+        last_group = groups[-1]
+        if not isinstance(last_group, list):
+            last_group = [last_group]
+        groups[-1] = last_group + arg_items[index:]
+
+    return groups
+
+
+def argument_groups_to_string(flags: GeneratorFlags, codeblock: CodeBlock) -> list[str]:
+    """Converts a codeblock's argument items into a list of Python argument strings."""
+    groups = group_argument_items(codeblock)
+    if groups is None:
+        return [argument_item_to_string(flags, i) for i in codeblock.args]
+
+    group_strings = []
+    for group in groups:
+        if group is None:
+            group_strings.append('None')
+        elif isinstance(group, list) and len(group) > 1:
+            group_strings.append('[' + ', '.join(argument_item_to_string(flags, i) for i in group) + ']')
+        elif isinstance(group, list):
+            group_strings.append(argument_item_to_string(flags, group[0]))
+        else:
+            group_strings.append(argument_item_to_string(flags, group))
+    return group_strings
+
+
+def has_generated_method(codeblock: CodeBlock) -> bool:
+    """Returns False if the codeblock's action does not have a generated method (such as deprecated actions)."""
+    if codeblock.type in NO_ACTION_BLOCKS or codeblock.type in EVENT_CODEBLOCKS:
+        return True
+    action_data = ACTION_DATA.get(codeblock.type, {}).get(codeblock.action_name)
+    if action_data is None or action_data.is_deprecated:
+        return False
+    return get_method_name_and_aliases(codeblock.type, codeblock.action_name) is not None
+
+
+def raw_codeblock_to_string(flags: GeneratorFlags, codeblock: CodeBlock, changed_tags: dict[str, str]) -> str:
+    """Creates a `CodeBlock` constructor call for codeblocks that don't have a generated method."""
+    arg_strings = [argument_item_to_string(flags, i) for i in codeblock.args]
+    args_tuple = '(' + ', '.join(arg_strings) + ',)' if arg_strings else '()'
+    tags_dict = '{' + ', '.join(f'{str_literal(t)}: {str_literal(o)}' for t, o in changed_tags.items()) + '}'
+    block_type = str_literal(codeblock.type)
+    action_name = str_literal(codeblock.action_name)
+    inverted = codeblock.data.get('attribute') == 'NOT'
+    sub_action = codeblock.data.get('subAction')
+
+    target_argument = ''
+    if codeblock.type in TARGET_CODEBLOCKS and codeblock.target.name != 'SELECTION':
+        target_argument = f', target=Target.{codeblock.target.name}'
+
+    if codeblock.type == 'repeat' or sub_action is not None:
+        sub_action_str = str_literal(sub_action) if sub_action is not None else 'None'
+        return f'CodeBlock.new_subaction_block({block_type}, {action_name}, {args_tuple}, {tags_dict}, {sub_action_str}, {inverted})'
+    if codeblock.type in {'if_player', 'if_var', 'if_game', 'if_entity'}:
+        return f'CodeBlock.new_conditional({block_type}, {action_name}, {args_tuple}, {tags_dict}, {inverted}{target_argument})'
+    return f'CodeBlock.new_action({block_type}, {action_name}, {args_tuple}, {tags_dict}{target_argument})'
+
+
 def string_to_python_name(string: str) -> str:
     """Converts `string` into a valid python identifier."""
     string = string.strip()
@@ -222,6 +357,8 @@ def generate_script(codeblocks: list[CodeBlock], flags: GeneratorFlags) -> str:
     indent_level = 0
     script_lines = []
     variable_assigned = False
+    raw_container_pending = False  # True if the last container codeblock was written with `CodeBlock`
+    raw_bracket_stack: list[bool] = []  # Whether each currently open bracket was written with `CodeBlock`
 
     if flags.include_import:
         script_lines.append(IMPORT_STATEMENT + '\n')
@@ -241,18 +378,32 @@ def generate_script(codeblocks: list[CodeBlock], flags: GeneratorFlags) -> str:
 
 
     for codeblock in codeblocks:
-        # Handle closing brackets
+        # Handle brackets
         if codeblock.type == 'bracket':
-            if codeblock.data['direct'] == 'close':
-                remove_comma_from_last_line()
+            bracket_type = str_literal(codeblock.data['type'])
+            if codeblock.data['direct'] == 'open':
+                raw_bracket_stack.append(raw_container_pending)
+                if raw_container_pending:
+                    add_script_line(flags, script_lines, indent_level, f"CodeBlock.new_bracket('open', {bracket_type})")
+                    indent_level += 1
+                raw_container_pending = False
+            else:
+                is_raw_bracket = raw_bracket_stack.pop() if raw_bracket_stack else False
                 indent_level -= 1
-                add_script_line(flags, script_lines, indent_level, '])')
+                if is_raw_bracket:
+                    add_script_line(flags, script_lines, indent_level, f"CodeBlock.new_bracket('close', {bracket_type})")
+                else:
+                    remove_comma_from_last_line()
+                    add_script_line(flags, script_lines, indent_level, '])')
             continue
 
         # Get codeblock function and set the action method
         function_name = CODEBLOCK_FUNCTION_LOOKUP[codeblock.type]
+        use_raw_codeblock = not has_generated_method(codeblock)
         if codeblock.type in NO_ACTION_BLOCKS:
             function_args = [str_literal(codeblock.action_name)]
+        elif use_raw_codeblock:
+            function_args = []
         else:
             method_data = get_method_name_and_aliases(codeblock.type, codeblock.action_name)
             if method_data is None:
@@ -272,27 +423,38 @@ def generate_script(codeblocks: list[CodeBlock], flags: GeneratorFlags) -> str:
             function_args[0] = str_literal(codeblock.data["data"])
         
         # Convert argument objects to valid Python strings
-        codeblock_args = [argument_item_to_string(flags, i) for i in codeblock.args]
-        if codeblock_args:
-            function_args.extend(codeblock_args)
+        if not use_raw_codeblock:
+            codeblock_args = argument_groups_to_string(flags, codeblock)
+            if codeblock_args:
+                function_args.extend(codeblock_args)
         
         sub_action = codeblock.data.get('subAction')
         
         # Add tags
+        changed_tags: dict[str, str] = {}
         if codeblock.tags:
             default_tags = codeblock.tags
             if sub_action is not None:
-                for conditional_block_type in CONDITIONAL_CODEBLOCKS:
-                    default_tags = get_default_tags(conditional_block_type, sub_action)
-                    if default_tags:
-                        break
+                default_tags = {}
+                if sub_action in SUBACTION_LOOKUP:
+                    # Sub-action names don't always match the condition's action name (e.g. 'PIsNear' -> 'IsNear')
+                    subaction_block_type, subaction_action = SUBACTION_LOOKUP[sub_action]
+                    default_tags = get_default_tags(subaction_block_type, subaction_action)
             else:
                 default_tags = get_default_tags(codeblock.data.get('block'), codeblock.action_name)
-            
+
             for tag, option in codeblock.tags.items():
-                if default_tags[tag] != option:
+                if default_tags.get(tag) != option:
+                    changed_tags[tag] = option
                     tag_param_name = to_valid_identifier(tag.lower())
                     function_args.append(f"{tag_param_name}='{option}'")
+        
+        # Use the CodeBlock class directly for actions without a generated method
+        if use_raw_codeblock:
+            line = raw_codeblock_to_string(flags, codeblock, changed_tags)
+            add_script_line(flags, script_lines, indent_level, line)
+            raw_container_pending = codeblock.type in CONTAINER_CODEBLOCKS
+            continue
         
         # Add sub-action for repeat and select object
         if sub_action is not None:
