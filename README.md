@@ -31,7 +31,7 @@ from dfpyre import *
 
 PlayerEvent.Join(codeblocks=[
     PlayerAction.SendMessage(Text('%default has joined!'), target=Target.ALL_PLAYERS),
-    PlayerAction.GiveItems([Item('diamond_sword'), Item('steak', 10)])
+    PlayerAction.GiveItems([Item('diamond_sword'), Item('apple', 10)])
 ]).build_and_send()
 ```
 
